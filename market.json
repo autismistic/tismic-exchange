@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T13:29:47-06:00",
+ "updated_at": "2026-12-03T13:38:57-06:00",
  "open": true,
  "last_tick": "2026-12-03T13:00:01-06:00",
  "index": 969.9,
@@ -120,8 +120,8 @@
     28.9,
     31.79
    ],
-   "shares_held": 0,
-   "holders": 0
+   "shares_held": 7,
+   "holders": 1
   },
   {
    "name": "tismicHANGINTHERE",
@@ -157,8 +157,8 @@
     89.63,
     86.94
    ],
-   "shares_held": 64,
-   "holders": 3
+   "shares_held": 58,
+   "holders": 2
   },
   {
    "name": "tismicKRYABOUTIT",
@@ -268,8 +268,8 @@
     67.7,
     81.24
    ],
-   "shares_held": 6,
-   "holders": 1
+   "shares_held": 12,
+   "holders": 2
   },
   {
    "name": "tismicPLEASE",
@@ -305,7 +305,7 @@
     28.9,
     31.79
    ],
-   "shares_held": 74,
+   "shares_held": 68,
    "holders": 3
   },
   {
@@ -582,7 +582,7 @@
   },
   {
    "login": "thekilla564",
-   "worth": 1046.41
+   "worth": 1031.54
   }
  ],
  "traders": {
@@ -1833,17 +1833,22 @@
    "trades": []
   },
   "thekilla564": {
-   "cash": 16.13,
-   "worth": 1046.41,
+   "cash": 3.67,
+   "worth": 1031.54,
    "holdings": [
     {
-     "emote": "tismicHANGINTHERE",
+     "emote": "tismicPARTY",
      "shares": 6,
-     "price": 86.94
+     "price": 81.24
     },
     {
      "emote": "tismicPLEASE",
-     "shares": 16,
+     "shares": 10,
+     "price": 31.79
+    },
+    {
+     "emote": "tismicGRIDDLE",
+     "shares": 7,
      "price": 31.79
     }
    ],
@@ -1858,6 +1863,46 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-03T13:38:57-06:00",
+     "side": "buy",
+     "emote": "tismicGRIDDLE",
+     "shares": 7,
+     "price": 31.79,
+     "fee": 2.23
+    },
+    {
+     "at": "2026-12-03T13:38:47-06:00",
+     "side": "sell",
+     "emote": "tismicPLEASE",
+     "shares": 7,
+     "price": 31.79,
+     "fee": 2.23
+    },
+    {
+     "at": "2026-12-03T13:31:07-06:00",
+     "side": "buy",
+     "emote": "tismicPLEASE",
+     "shares": 1,
+     "price": 31.79,
+     "fee": 0.32
+    },
+    {
+     "at": "2026-12-03T13:30:47-06:00",
+     "side": "buy",
+     "emote": "tismicPARTY",
+     "shares": 6,
+     "price": 81.24,
+     "fee": 4.87
+    },
+    {
+     "at": "2026-12-03T13:30:42-06:00",
+     "side": "sell",
+     "emote": "tismicHANGINTHERE",
+     "shares": 6,
+     "price": 86.94,
+     "fee": 5.22
+    },
     {
      "at": "2026-12-03T13:29:47-06:00",
      "side": "buy",
