@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T12:00:01-06:00",
+ "updated_at": "2026-12-03T12:15:31-06:00",
  "open": true,
  "last_tick": "2026-12-03T12:00:01-06:00",
  "index": 939.0,
@@ -333,8 +333,8 @@
     54.21,
     54.21
    ],
-   "shares_held": 61,
-   "holders": 3
+   "shares_held": 71,
+   "holders": 4
   },
   {
    "name": "tismicRATKING",
@@ -568,7 +568,7 @@
   },
   {
    "login": "thekilla564",
-   "worth": 1100.0
+   "worth": 1094.58
   }
  ],
  "traders": {
@@ -1732,16 +1732,31 @@
    "trades": []
   },
   "thekilla564": {
-   "cash": 1100.0,
-   "worth": 1100.0,
-   "holdings": [],
+   "cash": 552.48,
+   "worth": 1094.58,
+   "holdings": [
+    {
+     "emote": "tismicRAGE",
+     "shares": 10,
+     "price": 54.21
+    }
+   ],
    "history": [
     [
      "2026-12-03T12:00:01-06:00",
      1100.0
     ]
    ],
-   "trades": []
+   "trades": [
+    {
+     "at": "2026-12-03T12:15:31-06:00",
+     "side": "buy",
+     "emote": "tismicRAGE",
+     "shares": 10,
+     "price": 54.21,
+     "fee": 5.42
+    }
+   ]
   },
   "theangelsheaven": {
    "cash": 1100.0,
