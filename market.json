@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T14:23:13-06:00",
+ "updated_at": "2026-12-03T14:23:25-06:00",
  "open": true,
  "last_tick": "2026-12-03T14:00:01-06:00",
  "index": 973.5,
@@ -123,8 +123,8 @@
     31.79,
     34.97
    ],
-   "shares_held": 44,
-   "holders": 2
+   "shares_held": 105,
+   "holders": 3
   },
   {
    "name": "tismicHANGINTHERE",
@@ -552,7 +552,7 @@
   },
   {
    "login": "topmarine59",
-   "worth": 2174.15
+   "worth": 2152.82
   },
   {
    "login": "georgiawithak",
@@ -601,9 +601,15 @@
  ],
  "traders": {
   "topmarine59": {
-   "cash": 2174.15,
-   "worth": 2174.15,
-   "holdings": [],
+   "cash": 19.65,
+   "worth": 2152.82,
+   "holdings": [
+    {
+     "emote": "tismicGRIDDLE",
+     "shares": 61,
+     "price": 34.97
+    }
+   ],
    "history": [
     [
      "2026-11-23T12:00:01-06:00",
@@ -711,6 +717,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-03T14:23:24-06:00",
+     "side": "buy",
+     "emote": "tismicGRIDDLE",
+     "shares": 61,
+     "price": 34.97,
+     "fee": 21.33
+    },
     {
      "at": "2026-12-03T14:23:13-06:00",
      "side": "sell",
@@ -822,14 +836,6 @@
      "shares": 9,
      "price": 50.0,
      "fee": 4.5
-    },
-    {
-     "at": "2026-11-23T11:06:23-06:00",
-     "side": "buy",
-     "emote": "tismicTHANKYOU",
-     "shares": 10,
-     "price": 50.0,
-     "fee": 5.0
     }
    ]
   },
