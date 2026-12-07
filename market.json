@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T15:00:01-06:00",
+ "updated_at": "2026-12-07T15:01:56-06:00",
  "open": true,
  "last_tick": "2026-12-07T15:00:01-06:00",
  "index": 951.8,
@@ -147,7 +147,7 @@
     61.95,
     60.09
    ],
-   "shares_held": 13,
+   "shares_held": 14,
    "holders": 1
   },
   {
@@ -423,8 +423,8 @@
     42.49,
     41.22
    ],
-   "shares_held": 1,
-   "holders": 1
+   "shares_held": 0,
+   "holders": 0
   },
   {
    "name": "tismicRATKING",
@@ -672,7 +672,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 2481.39
+   "worth": 2480.38
   },
   {
    "login": "thekilla564",
@@ -1614,12 +1614,12 @@
    ]
   },
   "georgiawithak": {
-   "cash": 108.56,
-   "worth": 2481.39,
+   "cash": 88.68,
+   "worth": 2480.38,
    "holdings": [
     {
      "emote": "tismicGRIDDLE",
-     "shares": 13,
+     "shares": 14,
      "price": 60.09
     },
     {
@@ -1636,11 +1636,6 @@
      "emote": "tismicPLEASE",
      "shares": 10,
      "price": 36.34
-    },
-    {
-     "emote": "tismicRAGE",
-     "shares": 1,
-     "price": 41.22
     }
    ],
    "history": [
@@ -1774,6 +1769,22 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-07T15:01:56-06:00",
+     "side": "sell",
+     "emote": "tismicRAGE",
+     "shares": 1,
+     "price": 41.22,
+     "fee": 0.41
+    },
+    {
+     "at": "2026-12-07T15:00:48-06:00",
+     "side": "buy",
+     "emote": "tismicGRIDDLE",
+     "shares": 1,
+     "price": 60.09,
+     "fee": 0.6
+    },
     {
      "at": "2026-12-03T13:46:18-06:00",
      "side": "buy",
