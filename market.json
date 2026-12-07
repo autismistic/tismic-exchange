@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T12:00:01-06:00",
+ "updated_at": "2026-12-07T12:25:59-06:00",
  "open": true,
  "last_tick": "2026-12-07T12:00:01-06:00",
  "index": 947.6,
@@ -396,8 +396,8 @@
     46.55,
     45.15
    ],
-   "shares_held": 22,
-   "holders": 2
+   "shares_held": 1,
+   "holders": 1
   },
   {
    "name": "tismicRATKING",
@@ -618,7 +618,7 @@
  "leaderboard": [
   {
    "login": "somerasta",
-   "worth": 4003.98
+   "worth": 4103.98
   },
   {
    "login": "topmarine59",
@@ -661,6 +661,10 @@
    "worth": 1100.0
   },
   {
+   "login": "vladnakktv",
+   "worth": 1100.0
+  },
+  {
    "login": "carpathice",
    "worth": 1100.0
   },
@@ -678,7 +682,7 @@
   },
   {
    "login": "lordtismic",
-   "worth": 1002.92
+   "worth": 1093.44
   }
  ],
  "traders": {
@@ -942,8 +946,8 @@
    ]
   },
   "somerasta": {
-   "cash": 121.66,
-   "worth": 4003.98,
+   "cash": 221.66,
+   "worth": 4103.98,
    "holdings": [
     {
      "emote": "tismicHANGINTHERE",
@@ -2119,15 +2123,9 @@
    "trades": []
   },
   "lordtismic": {
-   "cash": 54.77,
-   "worth": 1002.92,
-   "holdings": [
-    {
-     "emote": "tismicRAGE",
-     "shares": 21,
-     "price": 45.15
-    }
-   ],
+   "cash": 1093.44,
+   "worth": 1093.44,
+   "holdings": [],
    "history": [
     [
      "2026-11-27T12:00:01-06:00",
@@ -2171,6 +2169,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-07T12:25:59-06:00",
+     "side": "sell",
+     "emote": "tismicRAGE",
+     "shares": 21,
+     "price": 45.15,
+     "fee": 9.48
+    },
     {
      "at": "2026-11-27T11:06:56-06:00",
      "side": "buy",
@@ -2478,6 +2484,13 @@
      1100.0
     ]
    ],
+   "trades": []
+  },
+  "vladnakktv": {
+   "cash": 1100.0,
+   "worth": 1100.0,
+   "holdings": [],
+   "history": [],
    "trades": []
   }
  }
