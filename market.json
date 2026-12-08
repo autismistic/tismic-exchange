@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:10:15-06:00",
+ "updated_at": "2026-12-08T16:11:01-06:00",
  "open": true,
  "last_tick": "2026-12-08T16:00:01-06:00",
  "index": 958.3,
@@ -441,8 +441,8 @@
     33.3,
     36.63
    ],
-   "shares_held": 489,
-   "holders": 3
+   "shares_held": 629,
+   "holders": 4
   },
   {
    "name": "tismicRAGE",
@@ -711,8 +711,8 @@
     70.8,
     68.68
    ],
-   "shares_held": 174,
-   "holders": 3
+   "shares_held": 99,
+   "holders": 2
   },
   {
    "name": "tismicYOULOSE",
@@ -780,7 +780,7 @@
   },
   {
    "login": "jimmorrison_",
-   "worth": 5266.67
+   "worth": 5163.88
   },
   {
    "login": "thekilla564",
@@ -803,11 +803,11 @@
    "worth": 1400.0
   },
   {
-   "login": "grodushere",
-   "worth": 1300.0
+   "login": "remmonn",
+   "worth": 1400.0
   },
   {
-   "login": "remmonn",
+   "login": "grodushere",
    "worth": 1300.0
   },
   {
@@ -1623,13 +1623,13 @@
    "trades": []
   },
   "jimmorrison_": {
-   "cash": 115.67,
-   "worth": 5266.67,
+   "cash": 35.68,
+   "worth": 5163.88,
    "holdings": [
     {
-     "emote": "tismicTOM",
-     "shares": 75,
-     "price": 68.68
+     "emote": "tismicPLEASE",
+     "shares": 140,
+     "price": 36.63
     }
    ],
    "history": [
@@ -1803,6 +1803,22 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-08T16:11:01-06:00",
+     "side": "buy",
+     "emote": "tismicPLEASE",
+     "shares": 140,
+     "price": 36.63,
+     "fee": 51.28
+    },
+    {
+     "at": "2026-12-08T16:10:22-06:00",
+     "side": "sell",
+     "emote": "tismicTOM",
+     "shares": 75,
+     "price": 68.68,
+     "fee": 51.51
+    },
     {
      "at": "2026-12-07T11:01:04-06:00",
      "side": "buy",
@@ -2456,8 +2472,8 @@
    "trades": []
   },
   "remmonn": {
-   "cash": 1300.0,
-   "worth": 1300.0,
+   "cash": 1400.0,
+   "worth": 1400.0,
    "holdings": [],
    "history": [
     [
