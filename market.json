@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T15:00:01-06:00",
+ "updated_at": "2026-12-08T15:10:01-06:00",
  "open": true,
  "last_tick": "2026-12-08T15:00:01-06:00",
  "index": 914.1,
@@ -433,7 +433,7 @@
     34.33,
     33.3
    ],
-   "shares_held": 10,
+   "shares_held": 5,
    "holders": 1
   },
   {
@@ -778,7 +778,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 2470.42
+   "worth": 2468.75
   },
   {
    "login": "crazybacon621",
@@ -1824,8 +1824,8 @@
    ]
   },
   "georgiawithak": {
-   "cash": 188.68,
-   "worth": 2470.42,
+   "cash": 353.51,
+   "worth": 2468.75,
    "holdings": [
     {
      "emote": "tismicPARTY",
@@ -1844,7 +1844,7 @@
     },
     {
      "emote": "tismicPLEASE",
-     "shares": 10,
+     "shares": 5,
      "price": 33.3
     }
    ],
@@ -2007,6 +2007,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-08T15:10:01-06:00",
+     "side": "sell",
+     "emote": "tismicPLEASE",
+     "shares": 5,
+     "price": 33.3,
+     "fee": 1.67
+    },
     {
      "at": "2026-12-07T15:01:56-06:00",
      "side": "sell",
