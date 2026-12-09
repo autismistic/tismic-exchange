@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T16:35:12-06:00",
+ "updated_at": "2026-12-09T16:38:58-06:00",
  "open": true,
  "last_tick": "2026-12-09T16:00:01-06:00",
  "index": 1159.6,
@@ -316,8 +316,8 @@
     16.34,
     15.85
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 21,
+   "holders": 2,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false
@@ -889,7 +889,7 @@
  "leaderboard": [
   {
    "login": "somerasta",
-   "worth": 19555.42
+   "worth": 19553.68
   },
   {
    "login": "topmarine59",
@@ -897,7 +897,7 @@
   },
   {
    "login": "jimmorrison_",
-   "worth": 10356.9
+   "worth": 10355.32
   },
   {
    "login": "thekilla564",
@@ -1298,13 +1298,18 @@
    ]
   },
   "somerasta": {
-   "cash": 178.64,
-   "worth": 19555.42,
+   "cash": 2.55,
+   "worth": 19553.68,
    "holdings": [
     {
      "emote": "tismicPARTY",
      "shares": 59,
      "price": 328.42
+    },
+    {
+     "emote": "tismicKRYABOUTIT",
+     "shares": 11,
+     "price": 15.85
     }
    ],
    "history": [
@@ -1511,6 +1516,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-09T16:37:12-06:00",
+     "side": "buy",
+     "emote": "tismicKRYABOUTIT",
+     "shares": 11,
+     "price": 15.85,
+     "fee": 1.74
+    },
+    {
      "at": "2026-12-09T15:23:44-06:00",
      "side": "buy",
      "emote": "tismicPARTY",
@@ -1621,14 +1634,6 @@
      "shares": 20,
      "price": 116.88,
      "fee": 23.38
-    },
-    {
-     "at": "2026-11-25T12:01:36-06:00",
-     "side": "buy",
-     "emote": "tismicHANGINTHERE",
-     "shares": 4,
-     "price": 50.59,
-     "fee": 2.02
     }
    ]
   },
@@ -1841,13 +1846,18 @@
    "trades": []
   },
   "jimmorrison_": {
-   "cash": 175.88,
-   "worth": 10356.9,
+   "cash": 15.8,
+   "worth": 10355.32,
    "holdings": [
     {
      "emote": "tismicPARTY",
      "shares": 31,
      "price": 328.42
+    },
+    {
+     "emote": "tismicKRYABOUTIT",
+     "shares": 10,
+     "price": 15.85
     }
    ],
    "history": [
@@ -2053,6 +2063,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-09T16:38:58-06:00",
+     "side": "buy",
+     "emote": "tismicKRYABOUTIT",
+     "shares": 10,
+     "price": 15.85,
+     "fee": 1.58
+    },
     {
      "at": "2026-12-09T15:45:06-06:00",
      "side": "buy",
