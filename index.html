@@ -71,6 +71,7 @@ tr[tabindex]:focus-visible{outline:2px solid var(--yellow);outline-offset:-2px}
 .tier{display:inline-block;font-size:11px;padding:0 5px;border:1px solid var(--line);color:var(--dim)}
 .tier.t2{border-color:var(--cyan);color:var(--cyan)}
 .tier.t3{border-color:var(--yellow);color:var(--yellow)}
+.hot{display:inline-block;font-size:11px;padding:0 5px;margin-left:4px;background:var(--down);color:#000;font-weight:700}
 td svg{display:block;margin-left:auto}
 
 .dhead{display:flex;gap:14px;align-items:center}
@@ -194,8 +195,10 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
       <ol class="rules">
         <li>Prices update at the top of every hour while LordTismic is live. Offline, the market is closed and prices freeze.</li>
         <li>Each chatter counts once per emote per hour. Posting it 50 times counts the same as once.</li>
-        <li>An emote rises when it gets a bigger share of chat's emote use than its own recent average, and falls when it gets less.</li>
+        <li>An emote rises when more chatters use it than its own recent hourly average, and falls when fewer do. Other emotes being popular doesn't pull it down.</li>
+        <li><span class="hot">HOT</span> means an emote is already used by a lot of chatters every hour. To keep rising, it needs even more people to join in. Click an emote to see how many it needs.</li>
         <li>Rises are capped at 10% per hour, and drops at 3%. Tier 2 rises at 2x and Tier 3 at 3x. All tiers fall at 1x.</li>
+        <li>Every hour, one random emote gets a bonus rise of 5 to 15%.</li>
         <li>No emote drops below $5.00.</li>
         <li>Buying and selling does not move the price. Only chat does.</li>
       </ol>
@@ -206,7 +209,7 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
         <dt>!market</dt><dd>Status and top movers</dd>
         <dt>!price RAGE</dt><dd>Price and last-hour change</dd>
         <dt>!buy RAGE 5</dt><dd>Buy 5 shares (or max)</dd>
-        <dt>!sell RAGE all</dt><dd>Sell shares</dd>
+        <dt>!sell RAGE all</dt><dd>Sell shares and see your return</dd>
         <dt>!portfolio</dt><dd>Your cash, shares and net worth</dd>
         <dt>!top</dt><dd>Richest traders</dd>
       </dl>
@@ -321,7 +324,7 @@ function render(){
     var p1=pct(e.price,e.prev), h=last24(e), p24=pct(e.price,h[0]);
     var tr=el('tr',{tabindex:'0','data-n':e.name});
     var td=el('td'), sp=el('span',{'class':'em'}); sp.appendChild(el('img',{src:e.img,alt:'',loading:'lazy'})); sp.appendChild(document.createTextNode(e.name)); td.appendChild(sp); tr.appendChild(td);
-    td=el('td'); td.appendChild(el('span',{'class':'tier t'+e.tier},'T'+e.tier)); tr.appendChild(td);
+    td=el('td'); td.appendChild(el('span',{'class':'tier t'+e.tier},'T'+e.tier)); if(e.hot) td.appendChild(el('span',{'class':'hot',title:'Needs '+e.needs+'+ chatters an hour to rise'},'HOT')); tr.appendChild(td);
     tr.appendChild(el('td',{},fmt(e.price)));
     tr.appendChild(el('td',{'class':cls(p1)},arrow(p1)+' '+sgn(p1)));
     tr.appendChild(el('td',{'class':cls(p24)},sgn(p24)));
@@ -353,7 +356,9 @@ function renderDetail(){
   $('dTitle').textContent='QUOTE: '+e.name;
   $('dImg').src=e.img; $('dImg').alt=e.name;
   $('dName').textContent=e.name;
-  $('dTier').textContent='Tier '+e.tier+(e.tier>1?'  |  rises at '+e.tier+'x, falls at 1x':'  |  standard moves');
+  $('dTier').textContent='Tier '+e.tier+(e.tier>1?'  |  rises at '+e.tier+'x, falls at 1x':'  |  standard moves')+
+    (e.needs?'  |  '+(e.hot?'HOT, ':'')+'rises with '+e.needs+'+ chatters this hour':'')+
+    (D.last_boost&&D.last_boost.emote===e.name&&D.last_boost.at===D.last_tick?'  |  random boost +'+D.last_boost.pct+'% last hour':'');
   $('dPrice').textContent=fmt(e.price);
   $('dChg').textContent=arrow(p1)+' '+sgn(p1)+' last hour'; $('dChg').className=cls(p1);
   $('chart').innerHTML=chart(e);
