@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T11:11:27-06:00",
+ "updated_at": "2026-12-09T11:31:25-06:00",
  "open": true,
  "last_tick": "2026-12-09T11:00:00-06:00",
  "index": 962.3,
@@ -486,8 +486,8 @@
     44.32,
     42.99
    ],
-   "shares_held": 488,
-   "holders": 3,
+   "shares_held": 221,
+   "holders": 2,
    "avg_users": 1.2,
    "needs": 2,
    "hot": false
@@ -861,7 +861,7 @@
  "leaderboard": [
   {
    "login": "somerasta",
-   "worth": 11504.31
+   "worth": 11489.53
   },
   {
    "login": "topmarine59",
@@ -1255,15 +1255,9 @@
    ]
   },
   "somerasta": {
-   "cash": 25.98,
-   "worth": 11504.31,
-   "holdings": [
-    {
-     "emote": "tismicPLEASE",
-     "shares": 267,
-     "price": 42.99
-    }
-   ],
+   "cash": 11489.53,
+   "worth": 11489.53,
+   "holdings": [],
    "history": [
     [
      "2026-11-23T12:00:01-06:00",
@@ -1448,6 +1442,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-09T11:31:25-06:00",
+     "side": "sell",
+     "emote": "tismicPLEASE",
+     "shares": 267,
+     "price": 42.99,
+     "fee": 114.78
+    },
+    {
      "at": "2026-12-08T16:09:36-06:00",
      "side": "buy",
      "emote": "tismicPLEASE",
@@ -1558,14 +1560,6 @@
      "shares": 2,
      "price": 60.74,
      "fee": 1.21
-    },
-    {
-     "at": "2026-11-24T11:47:29-06:00",
-     "side": "buy",
-     "emote": "tismicCLEANUP",
-     "shares": 2,
-     "price": 50.2,
-     "fee": 1.0
     }
    ]
   },
