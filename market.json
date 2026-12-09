@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-09T10:38:59-06:00",
- "open": false,
+ "updated_at": "2026-12-09T10:58:19-06:00",
+ "open": true,
  "last_tick": "2026-12-08T17:55:46-06:00",
  "index": 990.4,
- "stream_open_index": 941.2,
+ "stream_open_index": 990.4,
  "ticks": 44,
  "settings": {
   "start_price": 50,
