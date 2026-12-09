@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T13:08:52-06:00",
+ "updated_at": "2026-12-09T13:52:04-06:00",
  "open": true,
  "last_tick": "2026-12-09T13:00:00-06:00",
  "index": 941.2,
@@ -502,7 +502,7 @@
     47.29,
     52.02
    ],
-   "shares_held": 5,
+   "shares_held": 3,
    "holders": 1,
    "avg_users": 1.6,
    "needs": 2,
@@ -905,7 +905,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 2893.34
+   "worth": 2892.3
   },
   {
    "login": "lordtismic",
@@ -2088,8 +2088,8 @@
    ]
   },
   "georgiawithak": {
-   "cash": 11.91,
-   "worth": 2893.34,
+   "cash": 114.91,
+   "worth": 2892.3,
    "holdings": [
     {
      "emote": "tismicPARTY",
@@ -2113,7 +2113,7 @@
     },
     {
      "emote": "tismicPLEASE",
-     "shares": 5,
+     "shares": 3,
      "price": 52.02
     }
    ],
@@ -2300,6 +2300,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-09T13:52:04-06:00",
+     "side": "sell",
+     "emote": "tismicPLEASE",
+     "shares": 2,
+     "price": 52.02,
+     "fee": 1.04
+    },
     {
      "at": "2026-12-09T13:08:52-06:00",
      "side": "buy",
