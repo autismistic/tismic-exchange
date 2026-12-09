@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T17:55:46-06:00",
+ "updated_at": "2026-12-09T10:38:59-06:00",
  "open": false,
  "last_tick": "2026-12-08T17:55:46-06:00",
  "index": 990.4,
@@ -66,7 +66,10 @@
     34.46
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicDUCTED",
@@ -122,7 +125,10 @@
     30.38
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.7,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicGRIDDLE",
@@ -178,7 +184,10 @@
     44.47
    ],
    "shares_held": 14,
-   "holders": 1
+   "holders": 1,
+   "avg_users": 0.6,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicHANGINTHERE",
@@ -234,7 +243,10 @@
     73.28
    ],
    "shares_held": 6,
-   "holders": 1
+   "holders": 1,
+   "avg_users": 0.7,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicKRYABOUTIT",
@@ -290,7 +302,10 @@
     16.2
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicLIZZZ",
@@ -346,7 +361,10 @@
     54.57
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicPARTY",
@@ -402,7 +420,10 @@
     208.25
    ],
    "shares_held": 6,
-   "holders": 1
+   "holders": 1,
+   "avg_users": 0.6,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicPLEASE",
@@ -458,7 +479,10 @@
     44.32
    ],
    "shares_held": 629,
-   "holders": 4
+   "holders": 4,
+   "avg_users": 1.2,
+   "needs": 2,
+   "hot": false
   },
   {
    "name": "tismicRAGE",
@@ -514,7 +538,10 @@
     34.47
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicRATKING",
@@ -570,7 +597,10 @@
     18.38
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicSAVEME",
@@ -626,7 +656,10 @@
     18.38
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicTHANKYOU",
@@ -682,7 +715,10 @@
     35.32
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   },
   {
    "name": "tismicTOM",
@@ -738,7 +774,10 @@
     64.62
    ],
    "shares_held": 99,
-   "holders": 2
+   "holders": 2,
+   "avg_users": 2.6,
+   "needs": 3,
+   "hot": true
   },
   {
    "name": "tismicYOULOSE",
@@ -794,9 +833,13 @@
     16.2
    ],
    "shares_held": 0,
-   "holders": 0
+   "holders": 0,
+   "avg_users": 0.5,
+   "needs": 1,
+   "hot": false
   }
  ],
+ "last_boost": null,
  "leaderboard": [
   {
    "login": "somerasta",
