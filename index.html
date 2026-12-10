@@ -113,6 +113,12 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
 .tw .scroll table{min-width:440px}
 .side-buy{color:var(--up)} .side-sell{color:var(--down)}
 .empty{color:var(--dim)}
+.badge{display:inline-block;font-size:11px;padding:0 5px;margin-left:4px;color:#000;font-weight:700}
+.badge.sq{background:var(--yellow)} .badge.int{background:var(--cyan)}
+.tabs{display:flex;gap:6px;margin:0 0 8px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:13px;background:none;color:var(--dim);border:1px solid var(--line);padding:1px 8px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--cyan);color:#000;border-color:var(--cyan)}
+.tabs button:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
 .rules{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:7px}
 .rules li::marker{color:var(--cyan)}
 .cmds{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;margin:0}
@@ -146,6 +152,7 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
     <div class="kv"><span class="lbl">Last hour</span><b id="idxH">-</b></div>
     <div class="kv"><span class="lbl">This stream</span><b id="idxS">-</b></div>
     <div class="kv"><span class="lbl">Live hours traded</span><b id="hrs">-</b></div>
+    <div class="kv"><span class="lbl">Season</span><b id="season">-</b></div>
     <div class="kv"><span class="lbl">Status</span><b id="statusLine">Loading market data...</b></div>
   </section>
 
@@ -154,7 +161,7 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
       <h2>BOARD</h2>
       <div class="scroll">
         <table>
-          <thead><tr><th>Emote</th><th>Tier</th><th>Price</th><th>1H</th><th>24 live hrs</th><th>Trend</th><th>Shares held</th></tr></thead>
+          <thead><tr><th>Emote</th><th>Tier</th><th>Price</th><th>1H</th><th>24 live hrs</th><th>Trend</th><th>Shares owned</th></tr></thead>
           <tbody id="board"></tbody>
         </table>
       </div>
@@ -180,6 +187,8 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
         <div class="kv"><span class="lbl">Shares held</span><b id="sHeld"></b></div>
         <div class="kv"><span class="lbl">Holders</span><b id="sHolders"></b></div>
       </div>
+      <h3 class="lbl" style="margin:14px 0 4px">TOP HOLDERS</h3>
+      <ol class="lb" id="dTop"></ol>
       <div class="cmd" id="cmd"></div>
     </section>
   </div>
@@ -187,8 +196,13 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
   <div class="cols3">
     <section class="panel">
       <h2>TOP TRADERS</h2>
+      <div class="tabs" role="group" aria-label="Leaderboard">
+        <button type="button" data-lb="season" aria-pressed="true">This season</button>
+        <button type="button" data-lb="last" aria-pressed="false">Last season</button>
+        <button type="button" data-lb="all" aria-pressed="false">All time</button>
+      </div>
       <ol class="lb" id="lb"></ol>
-      <p class="foot-note">Net worth = Funny Money + shares at current price. Click a name to see their portfolio.</p>
+      <p class="foot-note" id="lbNote">Net worth = Funny Money + shares at current price. Click a name to see their portfolio.</p>
     </section>
     <section class="panel">
       <h2>HOW PRICES MOVE</h2>
@@ -196,11 +210,16 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
         <li>Prices update at the top of every hour while LordTismic is live. Offline, the market is closed and prices freeze.</li>
         <li>Each chatter counts once per emote per hour. Posting it 50 times counts the same as once.</li>
         <li>An emote rises when more chatters use it than its own recent hourly average, and falls when fewer do. Other emotes being popular doesn't pull it down.</li>
+        <li>A rise is up to 5% (10% for Tier 2, 15% for Tier 3) plus $1 for every chatter who used it that hour.</li>
+        <li>A drop is 3% when an emote is a little under its normal, up to 10% when it's far under (5+ chatters short).</li>
         <li><span class="hot">HOT</span> means an emote is already used by a lot of chatters every hour. To keep rising, it needs even more people to join in. Click an emote to see how many it needs.</li>
-        <li>Rises are capped at 10% per hour, and drops at 3%. Tier 2 rises at 2x and Tier 3 at 3x. All tiers fall at 1x.</li>
         <li>Every hour, one random emote gets a bonus rise of 5 to 15%.</li>
+        <li>Trading moves the price: each share bought pushes it up 0.2%, each share sold pushes it down 0.2%. You pay the average price along the way.</li>
+        <li>Each emote has only 100 shares. Once they're all owned, nobody can buy until someone sells.</li>
+        <li><span class="badge sq">SQUEEZE</span> Each emote has a 1% chance every hour of a short squeeze: +1000% for one hour, sell-only, then straight back to its old price.</li>
+        <li><span class="badge int">INTEREST</span> The 3 least-used emotes from last stream pay holders 5% of their shares' current value every hour this stream.</li>
         <li>No emote drops below $5.00.</li>
-        <li>Buying and selling does not move the price. Only chat does.</li>
+        <li>Seasons reset at the first stream on or after the 1st and 15th: everyone back to $1,000, no shares, prices back to $50. Top 5 score 10/7/5/3/1 points, everyone else who traded gets 1. Last season's top 3 get a smaller per-stream allowance ($0/$25/$50) for the next season.</li>
       </ol>
     </section>
     <section class="panel">
@@ -210,8 +229,11 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
         <dt>!price RAGE</dt><dd>Price and last-hour change</dd>
         <dt>!buy RAGE 5</dt><dd>Buy 5 shares (or max)</dd>
         <dt>!sell RAGE all</dt><dd>Sell shares and see your return</dd>
+        <dt>!confirm</dt><dd>Confirm a buy that gets you all 100 shares</dd>
         <dt>!portfolio</dt><dd>Your cash, shares and net worth</dd>
-        <dt>!top</dt><dd>Richest traders</dd>
+        <dt>!top</dt><dd>This season's richest traders</dd>
+        <dt>!season</dt><dd>Season end date and your rank</dd>
+        <dt>!alltime</dt><dd>All-time season points</dd>
       </dl>
       <p class="foot-note" id="econ">Everyone starts with $1,000 Funny Money and gets $100 for each stream they chat in. 1% fee on every trade. Trading only works while the market is open. Funny Money has no real-world value.</p>
     </section>
@@ -226,7 +248,9 @@ dialog.tw::backdrop{background:rgba(0,0,0,.75)}
       <div class="kv"><span class="lbl">Funny Money</span><b id="twCash"></b></div>
       <div class="kv"><span class="lbl">In shares</span><b id="twShares"></b></div>
       <div class="kv"><span class="lbl">Rank</span><b id="twRank"></b></div>
-      <div class="kv"><span class="lbl">Since first live hour</span><b id="twChg"></b></div>
+      <div class="kv"><span class="lbl">This season</span><b id="twChg"></b></div>
+      <div class="kv"><span class="lbl">Season points</span><b id="twPts"></b></div>
+      <div class="kv"><span class="lbl">1st / 2nd / 3rd</span><b id="twPod"></b></div>
     </div>
     <section>
       <h3>NET WORTH BY LIVE HOUR</h3>
@@ -313,6 +337,8 @@ function render(){
   if(D.stream_open_index&&open){var is=pct(D.index,D.stream_open_index);$('idxS').textContent=arrow(is)+' '+sgn(is);$('idxS').className=cls(is);}
   else{$('idxS').textContent='-';$('idxS').className='flat';}
   $('hrs').textContent=D.ticks;
+  if(D.season){var se=new Date(D.season.ends);
+    $('season').textContent=D.season.number+'  |  resets first stream on or after '+se.toLocaleDateString([],{month:'short',day:'numeric'});}
 
   var tape=em.map(function(e){var p=pct(e.price,e.prev);return '<span>'+e.name+' '+e.price.toFixed(2)+' <b class="'+cls(p)+'">'+arrow(p)+' '+sgn(p)+'</b></span>'}).join('');
   $('tape').innerHTML=tape+tape;
@@ -324,22 +350,19 @@ function render(){
     var p1=pct(e.price,e.prev), h=last24(e), p24=pct(e.price,h[0]);
     var tr=el('tr',{tabindex:'0','data-n':e.name});
     var td=el('td'), sp=el('span',{'class':'em'}); sp.appendChild(el('img',{src:e.img,alt:'',loading:'lazy'})); sp.appendChild(document.createTextNode(e.name)); td.appendChild(sp); tr.appendChild(td);
-    td=el('td'); td.appendChild(el('span',{'class':'tier t'+e.tier},'T'+e.tier)); if(e.hot) td.appendChild(el('span',{'class':'hot',title:'Needs '+e.needs+'+ chatters an hour to rise'},'HOT')); tr.appendChild(td);
+    td=el('td'); td.appendChild(el('span',{'class':'tier t'+e.tier},'T'+e.tier)); if(e.hot) td.appendChild(el('span',{'class':'hot',title:'Needs '+e.needs+'+ chatters an hour to rise'},'HOT'));
+    if(e.squeeze) td.appendChild(el('span',{'class':'badge sq',title:'Short squeeze: sell-only this hour'},'SQUEEZE'));
+    if(e.interest) td.appendChild(el('span',{'class':'badge int',title:'Pays holders 5% of their value every hour this stream'},'INTEREST'));
+    tr.appendChild(td);
     tr.appendChild(el('td',{},fmt(e.price)));
     tr.appendChild(el('td',{'class':cls(p1)},arrow(p1)+' '+sgn(p1)));
     tr.appendChild(el('td',{'class':cls(p24)},sgn(p24)));
     td=el('td'); td.innerHTML=spark(h,96,24,C[cls(p24)]); tr.appendChild(td);
-    tr.appendChild(el('td',{},Number(e.shares_held).toLocaleString()));
+    tr.appendChild(el('td',{},Number(e.shares_held).toLocaleString()+(D.settings.max_shares?' / '+D.settings.max_shares:'')));
     tb.appendChild(tr);
   });
 
-  var lb=$('lb'); lb.textContent='';
-  if(!D.leaderboard.length) lb.appendChild(el('li',{'class':'empty'},'No traders yet. Type !buy in chat to be first.'));
-  D.leaderboard.forEach(function(t,i){
-    var li=el('li'); li.appendChild(el('span',{'class':'r'},(i+1)+'.'));
-    var nm=el('span',{'class':'n'}), b=el('button',{'class':'who',type:'button','data-login':t.login},t.login); nm.appendChild(b); li.appendChild(nm);
-    li.appendChild(el('span',{},fmt(t.worth))); lb.appendChild(li);
-  });
+  renderBoards();
   if(tw.open&&twLogin) renderTrader(twLogin); else routeHash();
 
   var s=D.settings;
@@ -348,6 +371,35 @@ function render(){
   if(D.updated_at){var d=new Date(D.updated_at);$('upd').textContent='Data from '+d.toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});}
   renderDetail(); clockTick();
 }
+
+var lbMode='season';
+function renderBoards(){
+  var lb=$('lb'); lb.textContent='';
+  [].forEach.call(document.querySelectorAll('[data-lb]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-lb')===lbMode))});
+  var rows, empty, note;
+  if(lbMode==='last'){
+    var ls=D.last_season||{};
+    rows=(ls.results||[]).map(function(r){return {login:r.login,val:fmt(r.worth)+'  +'+r.points+' pts'}});
+    empty='No season has finished yet.'; note=ls.number?'Final standings of Season '+ls.number+'.':'';
+  } else if(lbMode==='all'){
+    rows=(D.all_time||[]).map(function(r){return {login:r.login,val:r.points+' pts  ('+r.firsts+'/'+r.seconds+'/'+r.thirds+')'}});
+    empty='No season has finished yet.'; note='Total season points. In brackets: 1st / 2nd / 3rd place finishes.';
+  } else {
+    rows=D.leaderboard.map(function(t){return {login:t.login,val:fmt(t.worth)}});
+    empty='No trades yet this season. Type !buy in chat to be first.';
+    note='This season, by net worth (Funny Money + shares at current price). Click a name to see their portfolio.';
+  }
+  if(!rows.length) lb.appendChild(el('li',{'class':'empty'},empty));
+  rows.forEach(function(t,i){
+    var li=el('li'); li.appendChild(el('span',{'class':'r'},(i+1)+'.'));
+    var nm=el('span',{'class':'n'}), b=el('button',{'class':'who',type:'button','data-login':t.login},t.login); nm.appendChild(b); li.appendChild(nm);
+    li.appendChild(el('span',{},t.val)); lb.appendChild(li);
+  });
+  $('lbNote').textContent=note;
+}
+[].forEach.call(document.querySelectorAll('[data-lb]'),function(b){
+  b.addEventListener('click',function(){lbMode=b.getAttribute('data-lb'); if(D) renderBoards();});
+});
 
 function renderDetail(){
   var e=D.emotes.filter(function(x){return x.name===sel})[0]; if(!e) return;
@@ -358,7 +410,10 @@ function renderDetail(){
   $('dName').textContent=e.name;
   $('dTier').textContent='Tier '+e.tier+(e.tier>1?'  |  rises at '+e.tier+'x, falls at 1x':'  |  standard moves')+
     (e.needs?'  |  '+(e.hot?'HOT, ':'')+'rises with '+e.needs+'+ chatters this hour':'')+
-    (D.last_boost&&D.last_boost.emote===e.name&&D.last_boost.at===D.last_tick?'  |  random boost +'+D.last_boost.pct+'% last hour':'');
+    (D.last_boost&&D.last_boost.emote===e.name&&D.last_boost.at===D.last_tick?'  |  random boost +'+D.last_boost.pct+'% last hour':'')+
+    (e.squeeze?'  |  SHORT SQUEEZE: sell-only, back to '+fmt(e.squeeze_from)+' next hour':'')+
+    (e.interest?'  |  INTEREST: pays holders 5% of value every hour this stream':'')+
+    (D.settings.max_shares?'  |  '+Math.max(0,D.settings.max_shares-e.shares_held)+' of '+D.settings.max_shares+' shares available':'');
   $('dPrice').textContent=fmt(e.price);
   $('dChg').textContent=arrow(p1)+' '+sgn(p1)+' last hour'; $('dChg').className=cls(p1);
   $('chart').innerHTML=chart(e);
@@ -366,6 +421,14 @@ function renderDetail(){
   $('sLow').textContent=fmt(Math.min.apply(null,h));
   $('sHeld').textContent=Number(e.shares_held).toLocaleString();
   $('sHolders').textContent=e.holders;
+  var dt=$('dTop'); dt.textContent='';
+  var th=e.top_holders||[];
+  if(!th.length) dt.appendChild(el('li',{'class':'empty'},'Nobody owns '+e.name+' yet.'));
+  th.forEach(function(t,i){
+    var li=el('li'); li.appendChild(el('span',{'class':'r'},(i+1)+'.'));
+    var nm=el('span',{'class':'n'}); nm.appendChild(el('button',{'class':'who',type:'button','data-login':t.login},t.login)); li.appendChild(nm);
+    li.appendChild(el('span',{},Number(t.shares).toLocaleString()+' shares')); dt.appendChild(li);
+  });
   var cmd=$('cmd'); cmd.className='cmd'+(open?'':' closed'); cmd.textContent='';
   if(open){
     cmd.appendChild(el('span',{'class':'p'},'> ')); cmd.appendChild(document.createTextNode('!buy '+e.name+' 5'));
@@ -412,6 +475,8 @@ function renderTrader(login){
   $('twRank').textContent=rank>=0?('#'+(rank+1)+' of '+D.leaderboard.length):'-';
   var hv=t.history.map(function(h){return h[1]}).concat([t.worth]);
   var ch=pct(t.worth,hv[0]); $('twChg').textContent=t.history.length?arrow(ch)+' '+sgn(ch):'-'; $('twChg').className=t.history.length?cls(ch):'flat';
+  var rec=t.record||{}; $('twPts').textContent=(rec.points||0)+(rec.seasons?' in '+rec.seasons+' season'+(rec.seasons===1?'':'s'):'');
+  $('twPod').textContent=(rec.firsts||0)+' / '+(rec.seconds||0)+' / '+(rec.thirds||0);
   $('twChart').innerHTML=lineChart(hv,600,200,D.settings.start_cash);
   var note=$('twChartNote'); note.hidden=t.history.length>1;
   note.textContent='History fills in one point per live hour.';
@@ -451,6 +516,7 @@ tw.addEventListener('close',function(){twLogin=null; if(location.hash.indexOf('#
 $('twClose').addEventListener('click',closeTrader);
 tw.addEventListener('click',function(ev){if(ev.target===tw) closeTrader();});
 $('lb').addEventListener('click',function(ev){var b=ev.target.closest('.who'); if(b) openTrader(b.getAttribute('data-login'));});
+$('dTop').addEventListener('click',function(ev){var b=ev.target.closest('.who'); if(b) openTrader(b.getAttribute('data-login'));});
 function routeHash(){ var h=decodeURIComponent(location.hash||''); if(h.indexOf('#t-')===0&&D) openTrader(h.slice(3)); }
 window.addEventListener('hashchange',routeHash);
 
