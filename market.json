@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-10T10:31:01-06:00",
- "open": false,
+ "updated_at": "2026-12-10T11:00:24-06:00",
+ "open": true,
  "last_tick": "2026-12-09T17:37:33-06:00",
  "index": 1201.6,
- "stream_open_index": 990.4,
+ "stream_open_index": 1201.6,
  "ticks": 52,
  "settings": {
   "start_price": 50,
@@ -40,7 +40,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicCLEANUP",
@@ -460,7 +460,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicPARTY",
@@ -892,7 +892,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicTOM",
