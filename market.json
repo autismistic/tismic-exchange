@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-10T15:20:49-06:00",
+ "updated_at": "2026-12-10T15:47:30-06:00",
  "open": false,
  "last_tick": "2026-12-10T15:20:48-06:00",
- "index": 1534.0,
+ "index": 1445.0,
  "stream_open_index": 1201.6,
  "ticks": 57,
  "settings": {
@@ -352,6 +352,25 @@
      "shares": 1
     }
    ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
+  },
+  {
+   "name": "tismicHOLY10K",
+   "tier": 3,
+   "img": "emotes/tismicHOLY10K.png",
+   "price": 50.0,
+   "prev": 50.0,
+   "history": [
+    50
+   ],
+   "shares_held": 0,
+   "holders": 0,
+   "avg_users": 0,
+   "needs": 1,
+   "hot": false,
+   "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -885,6 +904,44 @@
      "shares": 2
     }
    ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
+  },
+  {
+   "name": "tismicSPICY5K",
+   "tier": 2,
+   "img": "emotes/tismicSPICY5K.png",
+   "price": 50.0,
+   "prev": 50.0,
+   "history": [
+    50
+   ],
+   "shares_held": 0,
+   "holders": 0,
+   "avg_users": 0,
+   "needs": 1,
+   "hot": false,
+   "top_holders": [],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
+  },
+  {
+   "name": "tismicSUS1K",
+   "tier": 1,
+   "img": "emotes/tismicSUS1K.png",
+   "price": 50.0,
+   "prev": 50.0,
+   "history": [
+    50
+   ],
+   "shares_held": 0,
+   "holders": 0,
+   "avg_users": 0,
+   "needs": 1,
+   "hot": false,
+   "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
