@@ -1,17 +1,47 @@
 {
- "updated_at": "2026-12-09T17:37:34-06:00",
+ "updated_at": "2026-12-09T18:49:29-06:00",
  "open": false,
  "last_tick": "2026-12-09T17:37:33-06:00",
- "index": 1216.0,
+ "index": 1201.6,
  "stream_open_index": 990.4,
  "ticks": 52,
  "settings": {
   "start_price": 50,
   "start_cash": 1000,
   "stipend": 100,
-  "fee": 0.01
+  "fee": 0.01,
+  "max_shares": 100
  },
+ "season": {
+  "number": 1,
+  "started_at": "2026-12-09T18:49:29-06:00",
+  "ends": "2026-12-15T00:00:00-06:00"
+ },
+ "last_season": {
+  "number": null,
+  "results": []
+ },
+ "all_time": [],
  "emotes": [
+  {
+   "name": "Cody",
+   "tier": 1,
+   "img": "emotes/Cody.png",
+   "price": 50.0,
+   "prev": 50.0,
+   "history": [
+    50
+   ],
+   "shares_held": 0,
+   "holders": 0,
+   "avg_users": 0,
+   "needs": 1,
+   "hot": false,
+   "top_holders": [],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
+  },
   {
    "name": "tismicCLEANUP",
    "tier": 1,
@@ -72,7 +102,16 @@
    "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "thekilla564",
+     "shares": 7
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicDUCTED",
@@ -134,7 +173,11 @@
    "holders": 0,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicGRIDDLE",
@@ -196,7 +239,16 @@
    "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "georgiawithak",
+     "shares": 10
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicHANGINTHERE",
@@ -258,7 +310,16 @@
    "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "georgiawithak",
+     "shares": 6
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicKRYABOUTIT",
@@ -320,7 +381,20 @@
    "holders": 2,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "somerasta",
+     "shares": 11
+    },
+    {
+     "login": "jimmorrison_",
+     "shares": 10
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicLIZZZ",
@@ -382,7 +456,11 @@
    "holders": 0,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicPARTY",
@@ -444,7 +522,24 @@
    "holders": 5,
    "avg_users": 1.0,
    "needs": 2,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "somerasta",
+     "shares": 59
+    },
+    {
+     "login": "topmarine59",
+     "shares": 47
+    },
+    {
+     "login": "jimmorrison_",
+     "shares": 31
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicPLEASE",
@@ -506,7 +601,16 @@
    "holders": 1,
    "avg_users": 0.9,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "georgiawithak",
+     "shares": 3
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicRAGE",
@@ -568,7 +672,11 @@
    "holders": 0,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicRATKING",
@@ -630,7 +738,24 @@
    "holders": 3,
    "avg_users": 0.9,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "lordtismic",
+     "shares": 140
+    },
+    {
+     "login": "topmarine59",
+     "shares": 18
+    },
+    {
+     "login": "georgiawithak",
+     "shares": 10
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicSAVEME",
@@ -692,7 +817,16 @@
    "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "georgiawithak",
+     "shares": 6
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicTHANKYOU",
@@ -754,7 +888,11 @@
    "holders": 0,
    "avg_users": 0.5,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicTOM",
@@ -816,7 +954,11 @@
    "holders": 0,
    "avg_users": 0.8,
    "needs": 1,
-   "hot": false
+   "hot": false,
+   "top_holders": [],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   },
   {
    "name": "tismicYOULOSE",
@@ -878,7 +1020,16 @@
    "holders": 1,
    "avg_users": 1.7,
    "needs": 2,
-   "hot": false
+   "hot": false,
+   "top_holders": [
+    {
+     "login": "georgiawithak",
+     "shares": 23
+    }
+   ],
+   "squeeze": false,
+   "squeeze_from": null,
+   "interest": false
   }
  ],
  "last_boost": {
@@ -910,56 +1061,19 @@
   {
    "login": "lordtismic",
    "worth": 2766.94
-  },
-  {
-   "login": "crazybacon621",
-   "worth": 1600.0
-  },
-  {
-   "login": "grodushere",
-   "worth": 1400.0
-  },
-  {
-   "login": "dirtydieself250",
-   "worth": 1400.0
-  },
-  {
-   "login": "remmonn",
-   "worth": 1400.0
-  },
-  {
-   "login": "oceanblueyes1",
-   "worth": 1200.0
-  },
-  {
-   "login": "theangelsheaven",
-   "worth": 1200.0
-  },
-  {
-   "login": "wadegretzky",
-   "worth": 1200.0
-  },
-  {
-   "login": "vladnakktv",
-   "worth": 1100.0
-  },
-  {
-   "login": "carpathice",
-   "worth": 1100.0
-  },
-  {
-   "login": "mattato_",
-   "worth": 1100.0
-  },
-  {
-   "login": "infinitelifeplays",
-   "worth": 1100.0
   }
  ],
  "traders": {
   "topmarine59": {
    "cash": 4.2,
    "worth": 18730.38,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [
     {
      "emote": "tismicPARTY",
@@ -1308,6 +1422,13 @@
   "somerasta": {
    "cash": 2.55,
    "worth": 23229.66,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [
     {
      "emote": "tismicPARTY",
@@ -1656,6 +1777,13 @@
   "crazybacon621": {
    "cash": 1600.0,
    "worth": 1600.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -1872,6 +2000,13 @@
   "jimmorrison_": {
    "cash": 15.8,
    "worth": 12282.8,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [
     {
      "emote": "tismicPARTY",
@@ -2204,6 +2339,13 @@
   "georgiawithak": {
    "cash": 2.84,
    "worth": 4318.86,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [
     {
      "emote": "tismicPARTY",
@@ -2569,6 +2711,13 @@
   "dirtydieself250": {
    "cash": 1400.0,
    "worth": 1400.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -2769,6 +2918,13 @@
   "infinitelifeplays": {
    "cash": 1100.0,
    "worth": 1100.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -2965,6 +3121,13 @@
   "remmonn": {
    "cash": 1400.0,
    "worth": 1400.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -3157,6 +3320,13 @@
   "wadegretzky": {
    "cash": 1200.0,
    "worth": 1200.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -3313,6 +3483,13 @@
   "lordtismic": {
    "cash": 14.54,
    "worth": 2766.94,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [
     {
      "emote": "tismicRATKING",
@@ -3500,6 +3677,13 @@
   "grodushere": {
    "cash": 1400.0,
    "worth": 1400.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -3624,6 +3808,13 @@
   "thekilla564": {
    "cash": 19.42,
    "worth": 6097.33,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [
     {
      "emote": "tismicPARTY",
@@ -3880,6 +4071,13 @@
   "theangelsheaven": {
    "cash": 1200.0,
    "worth": 1200.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -4004,6 +4202,13 @@
   "mattato_": {
    "cash": 1100.0,
    "worth": 1100.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -4112,6 +4317,13 @@
   "carpathice": {
    "cash": 1100.0,
    "worth": 1100.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -4220,6 +4432,13 @@
   "oceanblueyes1": {
    "cash": 1200.0,
    "worth": 1200.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
@@ -4316,6 +4535,13 @@
   "vladnakktv": {
    "cash": 1100.0,
    "worth": 1100.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
    "holdings": [],
    "history": [
     [
