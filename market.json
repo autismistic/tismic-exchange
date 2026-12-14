@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-14T11:03:15-06:00",
+ "updated_at": "2026-12-14T11:04:15-06:00",
  "open": true,
  "last_tick": "2026-12-11T16:29:58-06:00",
- "index": 1238.4,
+ "index": 1238.6,
  "stream_open_index": 1238.4,
  "ticks": 64,
  "settings": {
@@ -861,7 +861,7 @@
    "name": "tismicRATKING",
    "tier": 1,
    "img": "emotes/tismicRATKING.png",
-   "price": 22.62,
+   "price": 22.8,
    "prev": 21.49,
    "history": [
     33.65,
@@ -913,7 +913,7 @@
     21.49,
     22.62
    ],
-   "shares_held": 43,
+   "shares_held": 47,
    "holders": 3,
    "avg_users": 1.0,
    "needs": 1,
@@ -921,7 +921,7 @@
    "top_holders": [
     {
      "login": "topmarine59",
-     "shares": 32
+     "shares": 36
     },
     {
      "login": "georgiawithak",
@@ -1350,11 +1350,11 @@
  "leaderboard": [
   {
    "login": "somerasta",
-   "worth": 49301.7
+   "worth": 49301.88
   },
   {
    "login": "topmarine59",
-   "worth": 26304.23
+   "worth": 26409.44
   },
   {
    "login": "jimmorrison_",
@@ -1366,7 +1366,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 4666.04
+   "worth": 4667.84
   },
   {
    "login": "lordtismic",
@@ -1375,8 +1375,8 @@
  ],
  "traders": {
   "topmarine59": {
-   "cash": 5.69,
-   "worth": 26304.23,
+   "cash": 13.94,
+   "worth": 26409.44,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1392,8 +1392,8 @@
     },
     {
      "emote": "tismicRATKING",
-     "shares": 32,
-     "price": 22.62
+     "shares": 36,
+     "price": 22.8
     }
    ],
    "history": [
@@ -1656,6 +1656,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-14T11:04:15-06:00",
+     "side": "buy",
+     "emote": "tismicRATKING",
+     "shares": 4,
+     "price": 22.71,
+     "fee": 0.91
+    },
+    {
      "at": "2026-12-11T11:26:39-06:00",
      "side": "buy",
      "emote": "tismicLION",
@@ -1766,20 +1774,12 @@
      "shares": 13,
      "price": 20.66,
      "fee": 2.69
-    },
-    {
-     "at": "2026-12-09T15:38:37-06:00",
-     "side": "buy",
-     "emote": "tismicPARTY",
-     "shares": 47,
-     "price": 273.68,
-     "fee": 128.63
     }
    ]
   },
   "somerasta": {
    "cash": 24.19,
-   "worth": 49301.7,
+   "worth": 49301.88,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1856,7 +1856,7 @@
     {
      "emote": "tismicRATKING",
      "shares": 1,
-     "price": 22.62
+     "price": 22.8
     },
     {
      "emote": "tismicYOULOSE",
@@ -2926,7 +2926,7 @@
   },
   "georgiawithak": {
    "cash": 119.73,
-   "worth": 4666.04,
+   "worth": 4667.84,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2963,7 +2963,7 @@
     {
      "emote": "tismicRATKING",
      "shares": 10,
-     "price": 22.62
+     "price": 22.8
     },
     {
      "emote": "tismicSAVEME",
