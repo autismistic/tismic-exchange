@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T11:12:17-06:00",
+ "updated_at": "2026-12-15T11:26:52-06:00",
  "open": true,
  "last_tick": "2026-12-15T11:00:01-06:00",
- "index": 1442.5,
+ "index": 1444.1,
  "stream_open_index": 1000.0,
  "ticks": 71,
  "settings": {
@@ -153,18 +153,23 @@
    "name": "tismicCLEANUP",
    "tier": 1,
    "img": "emotes/tismicCLEANUP.png",
-   "price": 50.0,
+   "price": 51.9,
    "prev": 50.0,
    "history": [
     50,
     50.0
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 19,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "topmarine59",
+     "shares": 19
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": true
@@ -233,18 +238,23 @@
    "name": "tismicHANGINTHERE",
    "tier": 1,
    "img": "emotes/tismicHANGINTHERE.png",
-   "price": 54.82,
+   "price": 55.26,
    "prev": 50.0,
    "history": [
     50,
     54.82
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 4,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "georgiawithak",
+     "shares": 4
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -398,13 +408,13 @@
    "name": "tismicRATKING",
    "tier": 1,
    "img": "emotes/tismicRATKING.png",
-   "price": 52.1,
+   "price": 51.58,
    "prev": 50.0,
    "history": [
     50,
     50.0
    ],
-   "shares_held": 21,
+   "shares_held": 16,
    "holders": 1,
    "avg_users": 0.9,
    "needs": 1,
@@ -412,7 +422,7 @@
    "top_holders": [
     {
      "login": "georgiawithak",
-     "shares": 21
+     "shares": 16
     }
    ],
    "squeeze": false,
@@ -587,18 +597,22 @@
  },
  "leaderboard": [
   {
-   "login": "georgiawithak",
-   "worth": 1111.33
-  },
-  {
    "login": "lordtismic",
    "worth": 1109.8
+  },
+  {
+   "login": "georgiawithak",
+   "worth": 1097.8
+  },
+  {
+   "login": "topmarine59",
+   "worth": 1033.37
   }
  ],
  "traders": {
   "topmarine59": {
-   "cash": 1025.0,
-   "worth": 1025.0,
+   "cash": 47.27,
+   "worth": 1033.37,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -606,7 +620,13 @@
     "thirds": 0,
     "seasons": 1
    },
-   "holdings": [],
+   "holdings": [
+    {
+     "emote": "tismicCLEANUP",
+     "shares": 19,
+     "price": 51.9
+    }
+   ],
    "history": [
     [
      "2026-12-15T11:00:01-06:00",
@@ -614,6 +634,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-15T11:26:02-06:00",
+     "side": "buy",
+     "emote": "tismicCLEANUP",
+     "shares": 19,
+     "price": 50.95,
+     "fee": 9.68
+    },
     {
      "at": "2026-12-14T13:49:39-06:00",
      "side": "sell",
@@ -725,14 +753,6 @@
      "shares": 2,
      "price": 14.19,
      "fee": 0.28
-    },
-    {
-     "at": "2026-12-10T11:16:21-06:00",
-     "side": "buy",
-     "emote": "tismicLIZZZ",
-     "shares": 1,
-     "price": 43.84,
-     "fee": 0.44
     }
    ]
   },
@@ -1036,8 +1056,8 @@
    ]
   },
   "georgiawithak": {
-   "cash": 17.23,
-   "worth": 1111.33,
+   "cash": 51.48,
+   "worth": 1097.8,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -1048,8 +1068,13 @@
    "holdings": [
     {
      "emote": "tismicRATKING",
-     "shares": 21,
-     "price": 52.1
+     "shares": 16,
+     "price": 51.58
+    },
+    {
+     "emote": "tismicHANGINTHERE",
+     "shares": 4,
+     "price": 55.26
     }
    ],
    "history": [
@@ -1059,6 +1084,22 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-15T11:26:52-06:00",
+     "side": "buy",
+     "emote": "tismicHANGINTHERE",
+     "shares": 4,
+     "price": 55.04,
+     "fee": 2.2
+    },
+    {
+     "at": "2026-12-15T11:26:25-06:00",
+     "side": "sell",
+     "emote": "tismicRATKING",
+     "shares": 5,
+     "price": 51.84,
+     "fee": 2.59
+    },
     {
      "at": "2026-12-15T11:12:17-06:00",
      "side": "buy",
@@ -1162,22 +1203,6 @@
      "shares": 1,
      "price": 382.71,
      "fee": 3.83
-    },
-    {
-     "at": "2026-12-10T11:06:07-06:00",
-     "side": "buy",
-     "emote": "Cody",
-     "shares": 1,
-     "price": 60.23,
-     "fee": 0.6
-    },
-    {
-     "at": "2026-12-09T13:54:16-06:00",
-     "side": "buy",
-     "emote": "tismicRATKING",
-     "shares": 10,
-     "price": 19.02,
-     "fee": 1.9
     }
    ]
   },
