@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T12:00:01-06:00",
+ "updated_at": "2026-12-15T12:01:06-06:00",
  "open": true,
  "last_tick": "2026-12-15T12:00:01-06:00",
- "index": 1453.5,
+ "index": 1451.0,
  "stream_open_index": 1000.0,
  "ticks": 72,
  "settings": {
@@ -155,24 +155,19 @@
    "name": "tismicCLEANUP",
    "tier": 1,
    "img": "emotes/tismicCLEANUP.png",
-   "price": 570.9,
+   "price": 549.21,
    "prev": 50.0,
    "history": [
     50,
     50.0,
     570.9
    ],
-   "shares_held": 19,
-   "holders": 1,
+   "shares_held": 0,
+   "holders": 0,
    "avg_users": 0.6,
    "needs": 1,
    "hot": false,
-   "top_holders": [
-    {
-     "login": "topmarine59",
-     "shares": 19
-    }
-   ],
+   "top_holders": [],
    "squeeze": true,
    "squeeze_from": 51.9,
    "interest": true
@@ -333,19 +328,24 @@
    "name": "tismicLIZZZ",
    "tier": 1,
    "img": "emotes/tismicLIZZZ.png",
-   "price": 55.7,
+   "price": 74.53,
    "prev": 50.0,
    "history": [
     50,
     50.0,
     55.7
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 169,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "topmarine59",
+     "shares": 169
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -621,7 +621,7 @@
  "leaderboard": [
   {
    "login": "topmarine59",
-   "worth": 11436.73
+   "worth": 12606.11
   },
   {
    "login": "lordtismic",
@@ -634,8 +634,8 @@
  ],
  "traders": {
   "topmarine59": {
-   "cash": 589.63,
-   "worth": 11436.73,
+   "cash": 10.54,
+   "worth": 12606.11,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -645,9 +645,9 @@
    },
    "holdings": [
     {
-     "emote": "tismicCLEANUP",
-     "shares": 19,
-     "price": 570.9
+     "emote": "tismicLIZZZ",
+     "shares": 169,
+     "price": 74.53
     }
    ],
    "history": [
@@ -661,6 +661,22 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-15T12:01:06-06:00",
+     "side": "buy",
+     "emote": "tismicLIZZZ",
+     "shares": 169,
+     "price": 65.11,
+     "fee": 110.04
+    },
+    {
+     "at": "2026-12-15T12:00:21-06:00",
+     "side": "sell",
+     "emote": "tismicCLEANUP",
+     "shares": 19,
+     "price": 560.05,
+     "fee": 106.41
+    },
     {
      "at": "2026-12-15T11:26:02-06:00",
      "side": "buy",
@@ -764,22 +780,6 @@
      "shares": 4,
      "price": 15.99,
      "fee": 0.64
-    },
-    {
-     "at": "2026-12-10T14:00:52-06:00",
-     "side": "sell",
-     "emote": "tismicLIZZZ",
-     "shares": 1,
-     "price": 65.52,
-     "fee": 0.66
-    },
-    {
-     "at": "2026-12-10T11:16:44-06:00",
-     "side": "buy",
-     "emote": "tismicRATKING",
-     "shares": 2,
-     "price": 14.19,
-     "fee": 0.28
     }
    ]
   },
