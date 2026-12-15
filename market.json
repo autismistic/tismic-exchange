@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-15T10:57:41-06:00",
+ "updated_at": "2026-12-15T11:00:01-06:00",
  "open": true,
- "last_tick": "2026-12-14T16:32:17-06:00",
- "index": 1000.0,
+ "last_tick": "2026-12-15T11:00:01-06:00",
+ "index": 1439.0,
  "stream_open_index": 1000.0,
- "ticks": 70,
+ "ticks": 71,
  "settings": {
   "start_price": 50,
   "start_cash": 1000,
@@ -116,7 +116,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -135,7 +136,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -154,7 +156,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -173,7 +176,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -192,7 +196,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -211,7 +216,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -227,10 +233,11 @@
    "name": "tismicHANGINTHERE",
    "tier": 1,
    "img": "emotes/tismicHANGINTHERE.png",
-   "price": 50.0,
+   "price": 54.82,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    54.82
    ],
    "shares_held": 0,
    "holders": 0,
@@ -249,7 +256,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -268,7 +276,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -287,7 +296,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -306,7 +316,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -325,7 +336,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -344,7 +356,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -363,7 +376,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -382,7 +396,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -401,7 +416,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -420,7 +436,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -439,7 +456,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -458,7 +476,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -474,10 +493,11 @@
    "name": "tismicTHANKYOU",
    "tier": 1,
    "img": "emotes/tismicTHANKYOU.png",
-   "price": 50.0,
+   "price": 550.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    550.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -485,8 +505,8 @@
    "needs": 1,
    "hot": false,
    "top_holders": [],
-   "squeeze": false,
-   "squeeze_from": null,
+   "squeeze": true,
+   "squeeze_from": 50.0,
    "interest": false
   },
   {
@@ -496,7 +516,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -515,7 +536,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -534,7 +556,8 @@
    "price": 50.0,
    "prev": 50.0,
    "history": [
-    50
+    50,
+    50.0
    ],
    "shares_held": 0,
    "holders": 0,
@@ -548,9 +571,9 @@
   }
  ],
  "last_boost": {
-  "emote": "tismicLIZZZ",
-  "pct": 11.2,
-  "at": "2026-12-14T16:00:01-06:00"
+  "emote": "tismicHANGINTHERE",
+  "pct": 9.6,
+  "at": "2026-12-15T11:00:01-06:00"
  },
  "leaderboard": [],
  "traders": {
@@ -565,7 +588,12 @@
     "seasons": 1
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": [
     {
      "at": "2026-12-14T13:49:39-06:00",
@@ -700,7 +728,12 @@
     "seasons": 1
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": [
     {
      "at": "2026-12-11T16:02:09-06:00",
@@ -835,7 +868,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "jimmorrison_": {
@@ -849,7 +887,12 @@
     "seasons": 1
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": [
     {
      "at": "2026-12-14T13:49:27-06:00",
@@ -984,7 +1027,12 @@
     "seasons": 1
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": [
     {
      "at": "2026-12-14T13:50:52-06:00",
@@ -1119,7 +1167,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "infinitelifeplays": {
@@ -1133,7 +1186,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "remmonn": {
@@ -1147,7 +1205,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "wadegretzky": {
@@ -1161,7 +1224,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "lordtismic": {
@@ -1175,7 +1243,12 @@
     "seasons": 1
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": [
     {
      "at": "2026-12-11T11:15:37-06:00",
@@ -1302,7 +1375,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "thekilla564": {
@@ -1316,7 +1394,12 @@
     "seasons": 1
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": [
     {
      "at": "2026-12-10T13:07:36-06:00",
@@ -1451,7 +1534,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "mattato_": {
@@ -1465,7 +1553,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "carpathice": {
@@ -1479,7 +1572,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "oceanblueyes1": {
@@ -1493,7 +1591,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "vladnakktv": {
@@ -1507,7 +1610,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "tomple202": {
@@ -1521,7 +1629,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   },
   "bionicgrub3": {
@@ -1535,7 +1648,12 @@
     "seasons": 0
    },
    "holdings": [],
-   "history": [],
+   "history": [
+    [
+     "2026-12-15T11:00:01-06:00",
+     1000.0
+    ]
+   ],
    "trades": []
   }
  }
