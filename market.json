@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T14:00:01-06:00",
+ "updated_at": "2026-12-16T14:06:19-06:00",
  "open": true,
  "last_tick": "2026-12-16T14:00:01-06:00",
- "index": 915.7,
+ "index": 916.2,
  "stream_open_index": 906.9,
  "ticks": 82,
  "settings": {
@@ -113,7 +113,7 @@
    "name": "Cody",
    "tier": 1,
    "img": "emotes/Cody.png",
-   "price": 45.85,
+   "price": 46.4,
    "prev": 504.35,
    "history": [
     50,
@@ -130,12 +130,17 @@
     504.35,
     45.85
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 6,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 6
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -897,7 +902,7 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 10431.15
+   "worth": 10430.0
   },
   {
    "login": "jimmorrison_",
@@ -1293,8 +1298,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 292.91,
-   "worth": 10431.15,
+   "cash": 13.36,
+   "worth": 10430.0,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1322,6 +1327,11 @@
      "emote": "tismicPARTY",
      "shares": 50,
      "price": 48.67
+    },
+    {
+     "emote": "Cody",
+     "shares": 6,
+     "price": 46.4
     }
    ],
    "history": [
@@ -1375,6 +1385,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-16T14:06:19-06:00",
+     "side": "buy",
+     "emote": "Cody",
+     "shares": 6,
+     "price": 46.13,
+     "fee": 2.77
+    },
     {
      "at": "2026-12-16T13:06:27-06:00",
      "side": "buy",
