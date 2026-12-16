@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T12:00:01-06:00",
+ "updated_at": "2026-12-16T12:02:22-06:00",
  "open": true,
  "last_tick": "2026-12-16T12:00:01-06:00",
- "index": 907.6,
+ "index": 907.5,
  "stream_open_index": 906.9,
  "ticks": 80,
  "settings": {
@@ -113,7 +113,7 @@
    "name": "Cody",
    "tier": 1,
    "img": "emotes/Cody.png",
-   "price": 46.79,
+   "price": 45.85,
    "prev": 40.4,
    "history": [
     50,
@@ -128,7 +128,7 @@
     40.4,
     46.79
    ],
-   "shares_held": 28,
+   "shares_held": 18,
    "holders": 1,
    "avg_users": 0.7,
    "needs": 1,
@@ -136,7 +136,7 @@
    "top_holders": [
     {
      "login": "crazybacon621",
-     "shares": 28
+     "shares": 18
     }
    ],
    "squeeze": false,
@@ -263,7 +263,7 @@
    "name": "tismicGRIDDLE",
    "tier": 1,
    "img": "emotes/tismicGRIDDLE.png",
-   "price": 43.67,
+   "price": 44.54,
    "prev": 40.4,
    "history": [
     50,
@@ -278,12 +278,16 @@
     40.4,
     43.67
    ],
-   "shares_held": 3,
-   "holders": 1,
+   "shares_held": 13,
+   "holders": 2,
    "avg_users": 0.6,
    "needs": 1,
    "hot": false,
    "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 10
+    },
     {
      "login": "georgiawithak",
      "shares": 3
@@ -819,11 +823,11 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 1335.65
+   "worth": 1309.29
   },
   {
    "login": "georgiawithak",
-   "worth": 1103.02
+   "worth": 1105.63
   },
   {
    "login": "lordtismic",
@@ -1190,8 +1194,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 25.53,
-   "worth": 1335.65,
+   "cash": 38.59,
+   "worth": 1309.29,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1202,8 +1206,13 @@
    "holdings": [
     {
      "emote": "Cody",
-     "shares": 28,
-     "price": 46.79
+     "shares": 18,
+     "price": 45.85
+    },
+    {
+     "emote": "tismicGRIDDLE",
+     "shares": 10,
+     "price": 44.54
     }
    ],
    "history": [
@@ -1249,6 +1258,22 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-16T12:02:22-06:00",
+     "side": "buy",
+     "emote": "tismicGRIDDLE",
+     "shares": 10,
+     "price": 44.11,
+     "fee": 4.41
+    },
+    {
+     "at": "2026-12-16T12:01:12-06:00",
+     "side": "sell",
+     "emote": "Cody",
+     "shares": 10,
+     "price": 46.32,
+     "fee": 4.63
+    },
     {
      "at": "2026-12-16T11:06:17-06:00",
      "side": "buy",
@@ -1437,7 +1462,7 @@
   },
   "georgiawithak": {
    "cash": 35.25,
-   "worth": 1103.02,
+   "worth": 1105.63,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -1459,7 +1484,7 @@
     {
      "emote": "tismicGRIDDLE",
      "shares": 3,
-     "price": 43.67
+     "price": 44.54
     }
    ],
    "history": [
