@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-16T13:13:32-06:00",
+ "updated_at": "2026-12-16T14:00:01-06:00",
  "open": true,
- "last_tick": "2026-12-16T13:00:01-06:00",
- "index": 1290.5,
+ "last_tick": "2026-12-16T14:00:01-06:00",
+ "index": 915.7,
  "stream_open_index": 906.9,
- "ticks": 81,
+ "ticks": 82,
  "settings": {
   "start_price": 50,
   "start_cash": 1000,
@@ -113,8 +113,8 @@
    "name": "Cody",
    "tier": 1,
    "img": "emotes/Cody.png",
-   "price": 486.19,
-   "prev": 46.79,
+   "price": 45.85,
+   "prev": 504.35,
    "history": [
     50,
     50.0,
@@ -127,24 +127,25 @@
     40.4,
     40.4,
     46.79,
-    504.35
+    504.35,
+    45.85
    ],
    "shares_held": 0,
    "holders": 0,
-   "avg_users": 0.6,
+   "avg_users": 0.5,
    "needs": 1,
    "hot": false,
    "top_holders": [],
-   "squeeze": true,
-   "squeeze_from": 45.85,
+   "squeeze": false,
+   "squeeze_from": null,
    "interest": false
   },
   {
    "name": "tismicBLOW",
    "tier": 1,
    "img": "emotes/tismicBLOW.gif",
-   "price": 41.54,
-   "prev": 42.82,
+   "price": 40.29,
+   "prev": 41.54,
    "history": [
     50,
     50.0,
@@ -157,7 +158,8 @@
     44.14,
     44.14,
     42.82,
-    41.54
+    41.54,
+    40.29
    ],
    "shares_held": 0,
    "holders": 0,
@@ -173,8 +175,8 @@
    "name": "tismicCLEANUP",
    "tier": 1,
    "img": "emotes/tismicCLEANUP.png",
-   "price": 41.93,
-   "prev": 43.23,
+   "price": 40.67,
+   "prev": 41.93,
    "history": [
     50,
     50.0,
@@ -187,7 +189,8 @@
     44.57,
     44.57,
     43.23,
-    41.93
+    41.93,
+    40.67
    ],
    "shares_held": 0,
    "holders": 0,
@@ -203,8 +206,8 @@
    "name": "tismicDRAGON",
    "tier": 1,
    "img": "emotes/tismicDRAGON.png",
-   "price": 38.77,
-   "prev": 39.19,
+   "price": 41.71,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -217,11 +220,12 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    41.71
    ],
    "shares_held": 10,
    "holders": 1,
-   "avg_users": 0.5,
+   "avg_users": 0.6,
    "needs": 1,
    "hot": false,
    "top_holders": [
@@ -238,8 +242,8 @@
    "name": "tismicDUCTED",
    "tier": 1,
    "img": "emotes/tismicDUCTED.png",
-   "price": 52.0,
-   "prev": 44.35,
+   "price": 55.6,
+   "prev": 47.27,
    "history": [
     50,
     50.0,
@@ -252,11 +256,12 @@
     40.4,
     40.4,
     44.35,
-    47.27
+    47.27,
+    55.6
    ],
    "shares_held": 50,
    "holders": 1,
-   "avg_users": 0.5,
+   "avg_users": 0.6,
    "needs": 1,
    "hot": false,
    "top_holders": [
@@ -273,8 +278,8 @@
    "name": "tismicGRIDDLE",
    "tier": 1,
    "img": "emotes/tismicGRIDDLE.png",
-   "price": 52.08,
-   "prev": 43.67,
+   "price": 56.68,
+   "prev": 48.86,
    "history": [
     50,
     50.0,
@@ -287,11 +292,12 @@
     40.4,
     40.4,
     43.67,
-    48.86
+    48.86,
+    56.68
    ],
    "shares_held": 47,
    "holders": 3,
-   "avg_users": 0.8,
+   "avg_users": 1.0,
    "needs": 1,
    "hot": false,
    "top_holders": [
@@ -316,8 +322,8 @@
    "name": "tismicHANGINTHERE",
    "tier": 1,
    "img": "emotes/tismicHANGINTHERE.png",
-   "price": 60.09,
-   "prev": 61.95,
+   "price": 58.29,
+   "prev": 60.09,
    "history": [
     50,
     54.82,
@@ -330,7 +336,8 @@
     54.23,
     58.05,
     61.95,
-    60.09
+    60.09,
+    58.29
    ],
    "shares_held": 4,
    "holders": 1,
@@ -351,8 +358,8 @@
    "name": "tismicHOLY10K",
    "tier": 3,
    "img": "emotes/tismicHOLY10K.png",
-   "price": 41.14,
-   "prev": 42.41,
+   "price": 43.86,
+   "prev": 41.14,
    "history": [
     50,
     50.0,
@@ -365,7 +372,8 @@
     43.72,
     43.72,
     42.41,
-    41.14
+    41.14,
+    43.86
    ],
    "shares_held": 0,
    "holders": 0,
@@ -381,8 +389,8 @@
    "name": "tismicKRYABOUTIT",
    "tier": 3,
    "img": "emotes/tismicKRYABOUTIT.png",
-   "price": 38.01,
-   "prev": 39.19,
+   "price": 36.87,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -395,7 +403,8 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    36.87
    ],
    "shares_held": 0,
    "holders": 0,
@@ -411,8 +420,8 @@
    "name": "tismicLION",
    "tier": 1,
    "img": "emotes/tismicLION.png",
-   "price": 38.75,
-   "prev": 39.17,
+   "price": 41.69,
+   "prev": 37.99,
    "history": [
     50,
     50.0,
@@ -425,11 +434,12 @@
     40.38,
     40.38,
     39.17,
-    37.99
+    37.99,
+    41.69
    ],
    "shares_held": 10,
    "holders": 1,
-   "avg_users": 0.5,
+   "avg_users": 0.6,
    "needs": 1,
    "hot": false,
    "top_holders": [
@@ -446,8 +456,8 @@
    "name": "tismicLIZZZ",
    "tier": 1,
    "img": "emotes/tismicLIZZZ.png",
-   "price": 72.92,
-   "prev": 103.48,
+   "price": 70.73,
+   "prev": 72.92,
    "history": [
     50,
     50.0,
@@ -460,11 +470,12 @@
     106.68,
     106.68,
     103.48,
-    72.92
+    72.92,
+    70.73
    ],
    "shares_held": 0,
    "holders": 0,
-   "avg_users": 0.7,
+   "avg_users": 0.6,
    "needs": 1,
    "hot": false,
    "top_holders": [],
@@ -476,8 +487,8 @@
    "name": "tismicPARTY",
    "tier": 2,
    "img": "emotes/tismicPARTY.png",
-   "price": 50.18,
-   "prev": 47.03,
+   "price": 48.67,
+   "prev": 45.62,
    "history": [
     50,
     50.0,
@@ -490,7 +501,8 @@
     48.48,
     48.48,
     47.03,
-    45.62
+    45.62,
+    48.67
    ],
    "shares_held": 70,
    "holders": 2,
@@ -515,8 +527,8 @@
    "name": "tismicPLEASE",
    "tier": 1,
    "img": "emotes/tismicPLEASE.gif",
-   "price": 38.01,
-   "prev": 39.19,
+   "price": 36.87,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -529,7 +541,8 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    36.87
    ],
    "shares_held": 0,
    "holders": 0,
@@ -545,8 +558,8 @@
    "name": "tismicRAGE",
    "tier": 1,
    "img": "emotes/tismicRAGE.gif",
-   "price": 38.01,
-   "prev": 39.19,
+   "price": 36.87,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -559,7 +572,8 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    36.87
    ],
    "shares_held": 0,
    "holders": 0,
@@ -575,8 +589,8 @@
    "name": "tismicRATKING",
    "tier": 1,
    "img": "emotes/tismicRATKING.png",
-   "price": 41.77,
-   "prev": 43.06,
+   "price": 40.52,
+   "prev": 41.77,
    "history": [
     50,
     50.0,
@@ -589,7 +603,8 @@
     44.39,
     44.39,
     43.06,
-    41.77
+    41.77,
+    40.52
    ],
    "shares_held": 16,
    "holders": 1,
@@ -610,8 +625,8 @@
    "name": "tismicSAVEME",
    "tier": 1,
    "img": "emotes/tismicSAVEME.png",
-   "price": 38.01,
-   "prev": 39.19,
+   "price": 36.87,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -624,7 +639,8 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    36.87
    ],
    "shares_held": 0,
    "holders": 0,
@@ -640,8 +656,8 @@
    "name": "tismicSPICY5K",
    "tier": 2,
    "img": "emotes/tismicSPICY5K.png",
-   "price": 38.01,
-   "prev": 39.19,
+   "price": 36.87,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -654,7 +670,8 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    36.87
    ],
    "shares_held": 0,
    "holders": 0,
@@ -670,8 +687,8 @@
    "name": "tismicSTONKS",
    "tier": 1,
    "img": "emotes/tismicSTONKS.gif",
-   "price": 46.43,
-   "prev": 43.42,
+   "price": 49.75,
+   "prev": 42.12,
    "history": [
     50,
     50.0,
@@ -684,11 +701,12 @@
     40.4,
     40.4,
     43.42,
-    42.12
+    42.12,
+    49.75
    ],
    "shares_held": 50,
    "holders": 1,
-   "avg_users": 0.5,
+   "avg_users": 0.6,
    "needs": 1,
    "hot": false,
    "top_holders": [
@@ -705,8 +723,8 @@
    "name": "tismicSUS1K",
    "tier": 1,
    "img": "emotes/tismicSUS1K.png",
-   "price": 41.01,
-   "prev": 42.28,
+   "price": 39.78,
+   "prev": 41.01,
    "history": [
     50,
     50.0,
@@ -719,7 +737,8 @@
     43.59,
     43.59,
     42.28,
-    41.01
+    41.01,
+    39.78
    ],
    "shares_held": 0,
    "holders": 0,
@@ -735,8 +754,8 @@
    "name": "tismicTHANKYOU",
    "tier": 1,
    "img": "emotes/tismicTHANKYOU.png",
-   "price": 73.38,
-   "prev": 46.14,
+   "price": 78.05,
+   "prev": 73.38,
    "history": [
     50,
     550.0,
@@ -749,7 +768,8 @@
     47.57,
     47.57,
     46.14,
-    73.38
+    73.38,
+    78.05
    ],
    "shares_held": 247,
    "holders": 1,
@@ -770,8 +790,8 @@
    "name": "tismicTOM",
    "tier": 1,
    "img": "emotes/tismicTOM.png",
-   "price": 38.01,
-   "prev": 39.19,
+   "price": 36.87,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -784,7 +804,8 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    36.87
    ],
    "shares_held": 0,
    "holders": 0,
@@ -800,8 +821,8 @@
    "name": "tismicW",
    "tier": 1,
    "img": "emotes/tismicW.png",
-   "price": 39.82,
-   "prev": 40.4,
+   "price": 42.81,
+   "prev": 39.19,
    "history": [
     50,
     50.0,
@@ -814,11 +835,12 @@
     40.4,
     444.4,
     40.4,
-    39.19
+    39.19,
+    42.81
    ],
    "shares_held": 8,
    "holders": 1,
-   "avg_users": 0.5,
+   "avg_users": 0.6,
    "needs": 1,
    "hot": false,
    "top_holders": [
@@ -835,8 +857,8 @@
    "name": "tismicYOULOSE",
    "tier": 1,
    "img": "emotes/tismicYOULOSE.png",
-   "price": 38.01,
-   "prev": 39.19,
+   "price": 36.87,
+   "prev": 38.01,
    "history": [
     50,
     50.0,
@@ -849,7 +871,8 @@
     40.4,
     40.4,
     39.19,
-    38.01
+    38.01,
+    36.87
    ],
    "shares_held": 0,
    "holders": 0,
@@ -863,36 +886,36 @@
   }
  ],
  "last_boost": {
-  "emote": "tismicDUCTED",
+  "emote": "tismicHOLY10K",
   "pct": 9.9,
-  "at": "2026-12-16T13:00:01-06:00"
+  "at": "2026-12-16T14:00:01-06:00"
  },
  "leaderboard": [
   {
    "login": "topmarine59",
-   "worth": 18202.38
+   "worth": 19363.3
   },
   {
    "login": "crazybacon621",
-   "worth": 9716.61
-  },
-  {
-   "login": "georgiawithak",
-   "worth": 1107.5
+   "worth": 10431.15
   },
   {
    "login": "jimmorrison_",
-   "worth": 1099.32
+   "worth": 1182.04
+  },
+  {
+   "login": "georgiawithak",
+   "worth": 1102.6
   },
   {
    "login": "lordtismic",
-   "worth": 1073.4
+   "worth": 1043.2
   }
  ],
  "traders": {
   "topmarine59": {
-   "cash": 25.44,
-   "worth": 18202.38,
+   "cash": 28.27,
+   "worth": 19363.3,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -904,12 +927,12 @@
     {
      "emote": "tismicTHANKYOU",
      "shares": 247,
-     "price": 73.38
+     "price": 78.05
     },
     {
      "emote": "tismicGRIDDLE",
      "shares": 1,
-     "price": 52.08
+     "price": 56.68
     }
    ],
    "history": [
@@ -956,6 +979,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      18199.16
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     19363.3
     ]
    ],
    "trades": [
@@ -1136,6 +1163,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1000.0
     ]
    ],
    "trades": [
@@ -1262,8 +1293,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 46.67,
-   "worth": 9716.61,
+   "cash": 292.91,
+   "worth": 10431.15,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1275,22 +1306,22 @@
     {
      "emote": "tismicDUCTED",
      "shares": 50,
-     "price": 52.0
-    },
-    {
-     "emote": "tismicPARTY",
-     "shares": 50,
-     "price": 50.18
+     "price": 55.6
     },
     {
      "emote": "tismicSTONKS",
      "shares": 50,
-     "price": 46.43
+     "price": 49.75
     },
     {
      "emote": "tismicGRIDDLE",
      "shares": 43,
-     "price": 52.08
+     "price": 56.68
+    },
+    {
+     "emote": "tismicPARTY",
+     "shares": 50,
+     "price": 48.67
     }
    ],
    "history": [
@@ -1337,6 +1368,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      9629.92
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     10431.15
     ]
    ],
    "trades": [
@@ -1416,7 +1451,7 @@
   },
   "jimmorrison_": {
    "cash": 5.56,
-   "worth": 1099.32,
+   "worth": 1182.04,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -1428,17 +1463,17 @@
     {
      "emote": "tismicDRAGON",
      "shares": 10,
-     "price": 38.77
+     "price": 41.71
     },
     {
      "emote": "tismicLION",
      "shares": 10,
-     "price": 38.75
+     "price": 41.69
     },
     {
      "emote": "tismicW",
      "shares": 8,
-     "price": 39.82
+     "price": 42.81
     }
    ],
    "history": [
@@ -1485,6 +1520,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1100.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1182.04
     ]
    ],
    "trades": [
@@ -1611,8 +1650,8 @@
    ]
   },
   "georgiawithak": {
-   "cash": 42.58,
-   "worth": 1107.5,
+   "cash": 51.08,
+   "worth": 1102.6,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -1624,17 +1663,17 @@
     {
      "emote": "tismicRATKING",
      "shares": 16,
-     "price": 41.77
+     "price": 40.52
     },
     {
      "emote": "tismicHANGINTHERE",
      "shares": 4,
-     "price": 60.09
+     "price": 58.29
     },
     {
      "emote": "tismicGRIDDLE",
      "shares": 3,
-     "price": 52.08
+     "price": 56.68
     }
    ],
    "history": [
@@ -1681,6 +1720,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1097.84
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1102.6
     ]
    ],
    "trades": [
@@ -1861,6 +1904,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1000.0
     ]
    ],
    "trades": []
@@ -1919,6 +1966,10 @@
     ],
     [
      "2026-12-16T13:00:01-06:00",
+     1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
      1000.0
     ]
    ],
@@ -1979,6 +2030,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1100.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1100.0
     ]
    ],
    "trades": []
@@ -2038,13 +2093,17 @@
     [
      "2026-12-16T13:00:01-06:00",
      1100.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1100.0
     ]
    ],
    "trades": []
   },
   "lordtismic": {
    "cash": 69.8,
-   "worth": 1073.4,
+   "worth": 1043.2,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -2056,7 +2115,7 @@
     {
      "emote": "tismicPARTY",
      "shares": 20,
-     "price": 50.18
+     "price": 48.67
     }
    ],
    "history": [
@@ -2103,6 +2162,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      982.2
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1043.2
     ]
    ],
    "trades": [
@@ -2283,6 +2346,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1100.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1100.0
     ]
    ],
    "trades": []
@@ -2341,6 +2408,10 @@
     ],
     [
      "2026-12-16T13:00:01-06:00",
+     1100.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
      1100.0
     ]
    ],
@@ -2522,6 +2593,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1000.0
     ]
    ],
    "trades": []
@@ -2580,6 +2655,10 @@
     ],
     [
      "2026-12-16T13:00:01-06:00",
+     1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
      1000.0
     ]
    ],
@@ -2640,6 +2719,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1000.0
     ]
    ],
    "trades": []
@@ -2698,6 +2781,10 @@
     ],
     [
      "2026-12-16T13:00:01-06:00",
+     1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
      1000.0
     ]
    ],
@@ -2758,6 +2845,10 @@
     [
      "2026-12-16T13:00:01-06:00",
      1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1000.0
     ]
    ],
    "trades": []
@@ -2816,6 +2907,10 @@
     ],
     [
      "2026-12-16T13:00:01-06:00",
+     1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
      1000.0
     ]
    ],
@@ -2876,6 +2971,29 @@
     [
      "2026-12-16T13:00:01-06:00",
      1000.0
+    ],
+    [
+     "2026-12-16T14:00:01-06:00",
+     1000.0
+    ]
+   ],
+   "trades": []
+  },
+  "adammm67ab": {
+   "cash": 1100.0,
+   "worth": 1100.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
+   "holdings": [],
+   "history": [
+    [
+     "2026-12-16T14:00:01-06:00",
+     1100.0
     ]
    ],
    "trades": []
