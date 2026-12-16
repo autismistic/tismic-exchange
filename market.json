@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T11:06:17-06:00",
+ "updated_at": "2026-12-16T11:25:38-06:00",
  "open": true,
  "last_tick": "2026-12-16T11:00:01-06:00",
- "index": 1263.5,
+ "index": 1263.7,
  "stream_open_index": 906.9,
  "ticks": 79,
  "settings": {
@@ -258,7 +258,7 @@
    "name": "tismicGRIDDLE",
    "tier": 1,
    "img": "emotes/tismicGRIDDLE.png",
-   "price": 40.4,
+   "price": 40.64,
    "prev": 40.4,
    "history": [
     50,
@@ -272,12 +272,17 @@
     40.4,
     40.4
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 3,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "georgiawithak",
+     "shares": 3
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": true
@@ -795,7 +800,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 1093.92
+   "worth": 1093.06
   },
   {
    "login": "lordtismic",
@@ -1220,8 +1225,8 @@
    ]
   },
   "jimmorrison_": {
-   "cash": 1050.0,
-   "worth": 1050.0,
+   "cash": 1100.0,
+   "worth": 1100.0,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -1392,8 +1397,8 @@
    ]
   },
   "georgiawithak": {
-   "cash": 151.48,
-   "worth": 1093.92,
+   "cash": 28.7,
+   "worth": 1093.06,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -1411,6 +1416,11 @@
      "emote": "tismicHANGINTHERE",
      "shares": 4,
      "price": 58.05
+    },
+    {
+     "emote": "tismicGRIDDLE",
+     "shares": 3,
+     "price": 40.64
     }
    ],
    "history": [
@@ -1452,6 +1462,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-16T11:25:38-06:00",
+     "side": "buy",
+     "emote": "tismicGRIDDLE",
+     "shares": 3,
+     "price": 40.52,
+     "fee": 1.22
+    },
     {
      "at": "2026-12-15T11:26:52-06:00",
      "side": "buy",
@@ -1563,14 +1581,6 @@
      "shares": 15,
      "price": 27.43,
      "fee": 4.11
-    },
-    {
-     "at": "2026-12-10T11:15:07-06:00",
-     "side": "sell",
-     "emote": "tismicPARTY",
-     "shares": 1,
-     "price": 382.71,
-     "fee": 3.83
     }
    ]
   },
