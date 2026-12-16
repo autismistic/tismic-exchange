@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-16T10:26:16-06:00",
- "open": false,
+ "updated_at": "2026-12-16T10:58:19-06:00",
+ "open": true,
  "last_tick": "2026-12-15T17:15:57-06:00",
  "index": 906.9,
- "stream_open_index": 1000.0,
+ "stream_open_index": 906.9,
  "ticks": 78,
  "settings": {
   "start_price": 50,
@@ -188,7 +188,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicDRAGON",
@@ -269,7 +269,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicHANGINTHERE",
