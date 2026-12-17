@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T13:00:01-06:00",
+ "updated_at": "2026-12-17T13:01:55-06:00",
  "open": true,
  "last_tick": "2026-12-17T13:00:01-06:00",
- "index": 897.5,
+ "index": 898.1,
  "stream_open_index": 918.3,
  "ticks": 89,
  "settings": {
@@ -113,7 +113,7 @@
    "name": "Cody",
    "tier": 1,
    "img": "emotes/Cody.png",
-   "price": 37.49,
+   "price": 38.17,
    "prev": 38.65,
    "history": [
     50,
@@ -137,15 +137,19 @@
     38.65,
     37.49
    ],
-   "shares_held": 6,
-   "holders": 1,
+   "shares_held": 15,
+   "holders": 2,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
    "top_holders": [
     {
      "login": "crazybacon621",
-     "shares": 6
+     "shares": 14
+    },
+    {
+     "login": "topmarine59",
+     "shares": 1
     }
    ],
    "squeeze": false,
@@ -1061,11 +1065,11 @@
  "leaderboard": [
   {
    "login": "topmarine59",
-   "worth": 27958.02
+   "worth": 27957.68
   },
   {
    "login": "crazybacon621",
-   "worth": 11609.93
+   "worth": 11614.03
   },
   {
    "login": "jimmorrison_",
@@ -1082,8 +1086,8 @@
  ],
  "traders": {
   "topmarine59": {
-   "cash": 57.11,
-   "worth": 27958.02,
+   "cash": 18.6,
+   "worth": 27957.68,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -1101,6 +1105,11 @@
      "emote": "tismicGRIDDLE",
      "shares": 1,
      "price": 58.73
+    },
+    {
+     "emote": "Cody",
+     "shares": 1,
+     "price": 38.17
     }
    ],
    "history": [
@@ -1182,6 +1191,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-17T13:01:55-06:00",
+     "side": "buy",
+     "emote": "Cody",
+     "shares": 1,
+     "price": 38.13,
+     "fee": 0.38
+    },
     {
      "at": "2026-12-17T12:06:27-06:00",
      "side": "buy",
@@ -1293,14 +1310,6 @@
      "shares": 36,
      "price": 23.06,
      "fee": 8.3
-    },
-    {
-     "at": "2026-12-14T11:04:15-06:00",
-     "side": "buy",
-     "emote": "tismicRATKING",
-     "shares": 4,
-     "price": 22.71,
-     "fee": 0.91
     }
    ]
   },
@@ -1517,8 +1526,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 338.54,
-   "worth": 11609.93,
+   "cash": 33.2,
+   "worth": 11614.03,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1554,8 +1563,8 @@
     },
     {
      "emote": "Cody",
-     "shares": 6,
-     "price": 37.49
+     "shares": 14,
+     "price": 38.17
     }
    ],
    "history": [
@@ -1637,6 +1646,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-17T13:01:34-06:00",
+     "side": "buy",
+     "emote": "Cody",
+     "shares": 8,
+     "price": 37.79,
+     "fee": 3.02
+    },
     {
      "at": "2026-12-17T11:52:06-06:00",
      "side": "buy",
