@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T15:00:01-06:00",
+ "updated_at": "2026-12-17T15:04:01-06:00",
  "open": true,
  "last_tick": "2026-12-17T15:00:01-06:00",
- "index": 886.5,
+ "index": 886.8,
  "stream_open_index": 918.3,
  "ticks": 91,
  "settings": {
@@ -981,7 +981,7 @@
    "name": "tismicTOM",
    "tier": 1,
    "img": "emotes/tismicTOM.png",
-   "price": 50.85,
+   "price": 51.16,
    "prev": 47.7,
    "history": [
     50,
@@ -1007,7 +1007,7 @@
     47.7,
     50.85
    ],
-   "shares_held": 32,
+   "shares_held": 35,
    "holders": 2,
    "avg_users": 0.9,
    "needs": 1,
@@ -1019,7 +1019,7 @@
     },
     {
      "login": "jimmorrison_",
-     "shares": 10
+     "shares": 13
     }
    ],
    "squeeze": false,
@@ -1119,11 +1119,11 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 12226.09
+   "worth": 12232.91
   },
   {
    "login": "jimmorrison_",
-   "worth": 3335.42
+   "worth": 3337.47
   },
   {
    "login": "lordtismic",
@@ -1593,7 +1593,7 @@
   },
   "crazybacon621": {
    "cash": 225.76,
-   "worth": 12226.09,
+   "worth": 12232.91,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1625,7 +1625,7 @@
     {
      "emote": "tismicTOM",
      "shares": 22,
-     "price": 50.85
+     "price": 51.16
     },
     {
      "emote": "Cody",
@@ -1843,8 +1843,8 @@
    ]
   },
   "jimmorrison_": {
-   "cash": 157.78,
-   "worth": 3335.42,
+   "cash": 3.25,
+   "worth": 3337.47,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -1859,14 +1859,14 @@
      "price": 52.28
     },
     {
+     "emote": "tismicTOM",
+     "shares": 13,
+     "price": 51.16
+    },
+    {
      "emote": "Cody",
      "shares": 11,
      "price": 52.54
-    },
-    {
-     "emote": "tismicTOM",
-     "shares": 10,
-     "price": 50.85
     }
    ],
    "history": [
@@ -1956,6 +1956,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-17T15:04:01-06:00",
+     "side": "buy",
+     "emote": "tismicTOM",
+     "shares": 3,
+     "price": 51.0,
+     "fee": 1.53
+    },
     {
      "at": "2026-12-17T14:02:33-06:00",
      "side": "buy",
@@ -2067,14 +2075,6 @@
      "shares": 30,
      "price": 477.67,
      "fee": 143.3
-    },
-    {
-     "at": "2026-12-11T12:02:49-06:00",
-     "side": "buy",
-     "emote": "tismicDRAGON",
-     "shares": 1,
-     "price": 51.0,
-     "fee": 0.51
     }
    ]
   },
