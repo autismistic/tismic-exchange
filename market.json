@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17T10:22:49-06:00",
- "open": false,
+ "updated_at": "2026-12-17T10:56:35-06:00",
+ "open": true,
  "last_tick": "2026-12-16T17:17:12-06:00",
  "index": 918.3,
- "stream_open_index": 906.9,
+ "stream_open_index": 918.3,
  "ticks": 86,
  "settings": {
   "start_price": 50,
@@ -345,7 +345,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicHANGINTHERE",
@@ -609,7 +609,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicRAGE",
@@ -794,7 +794,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicSUS1K",
@@ -904,7 +904,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicW",
