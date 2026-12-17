@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T11:00:44-06:00",
+ "updated_at": "2026-12-17T11:51:00-06:00",
  "open": true,
  "last_tick": "2026-12-17T11:00:01-06:00",
- "index": 915.2,
+ "index": 911.6,
  "stream_open_index": 918.3,
  "ticks": 87,
  "settings": {
@@ -537,7 +537,7 @@
    "name": "tismicPARTY",
    "tier": 2,
    "img": "emotes/tismicPARTY.png",
-   "price": 41.8,
+   "price": 37.62,
    "prev": 43.09,
    "history": [
     50,
@@ -559,16 +559,12 @@
     43.09,
     41.8
    ],
-   "shares_held": 70,
-   "holders": 2,
+   "shares_held": 20,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
    "top_holders": [
-    {
-     "login": "crazybacon621",
-     "shares": 50
-    },
     {
      "login": "lordtismic",
      "shares": 20
@@ -1012,11 +1008,11 @@
  "leaderboard": [
   {
    "login": "topmarine59",
-   "worth": 23850.52
+   "worth": 23875.52
   },
   {
    "login": "crazybacon621",
-   "worth": 10864.24
+   "worth": 10839.88
   },
   {
    "login": "jimmorrison_",
@@ -1028,13 +1024,13 @@
   },
   {
    "login": "lordtismic",
-   "worth": 905.8
+   "worth": 822.2
   }
  ],
  "traders": {
   "topmarine59": {
-   "cash": 37.22,
-   "worth": 23850.52,
+   "cash": 62.22,
+   "worth": 23875.52,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -1452,8 +1448,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 785.73,
-   "worth": 10864.24,
+   "cash": 2851.37,
+   "worth": 10839.88,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1476,11 +1472,6 @@
      "emote": "tismicGRIDDLE",
      "shares": 43,
      "price": 54.37
-    },
-    {
-     "emote": "tismicPARTY",
-     "shares": 50,
-     "price": 41.8
     },
     {
      "emote": "Cody",
@@ -1559,6 +1550,14 @@
     ]
    ],
    "trades": [
+    {
+     "at": "2026-12-17T11:51:00-06:00",
+     "side": "sell",
+     "emote": "tismicPARTY",
+     "shares": 50,
+     "price": 39.71,
+     "fee": 19.86
+    },
     {
      "at": "2026-12-16T14:06:19-06:00",
      "side": "buy",
@@ -2415,7 +2414,7 @@
   },
   "lordtismic": {
    "cash": 69.8,
-   "worth": 905.8,
+   "worth": 822.2,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -2427,7 +2426,7 @@
     {
      "emote": "tismicPARTY",
      "shares": 20,
-     "price": 41.8
+     "price": 37.62
     }
    ],
    "history": [
@@ -3528,6 +3527,20 @@
      1100.0
     ]
    ],
+   "trades": []
+  },
+  "rohan5111": {
+   "cash": 1100.0,
+   "worth": 1100.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
+   "holdings": [],
+   "history": [],
    "trades": []
   }
  }
