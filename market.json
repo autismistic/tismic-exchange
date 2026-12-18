@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T12:15:45-06:00",
+ "updated_at": "2026-12-18T12:17:39-06:00",
  "open": true,
  "last_tick": "2026-12-18T12:00:01-06:00",
- "index": 860.2,
+ "index": 861.7,
  "stream_open_index": 861.8,
  "ticks": 97,
  "settings": {
@@ -819,7 +819,7 @@
    "name": "tismicRATKING",
    "tier": 1,
    "img": "emotes/tismicRATKING.png",
-   "price": 29.44,
+   "price": 31.21,
    "prev": 30.35,
    "history": [
     50,
@@ -851,12 +851,16 @@
     30.35,
     29.44
    ],
-   "shares_held": 16,
-   "holders": 1,
+   "shares_held": 46,
+   "holders": 2,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
    "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 30
+    },
     {
      "login": "georgiawithak",
      "shares": 16
@@ -1266,7 +1270,7 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 13765.73
+   "worth": 13783.33
   },
   {
    "login": "jimmorrison_",
@@ -1278,7 +1282,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 1262.61
+   "worth": 1290.93
   }
  ],
  "traders": {
@@ -1787,8 +1791,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 959.97,
-   "worth": 13765.73,
+   "cash": 41.27,
+   "worth": 13783.33,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1826,6 +1830,11 @@
      "emote": "Cody",
      "shares": 18,
      "price": 61.16
+    },
+    {
+     "emote": "tismicRATKING",
+     "shares": 30,
+     "price": 31.21
     }
    ],
    "history": [
@@ -1940,6 +1949,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-18T12:17:39-06:00",
+     "side": "buy",
+     "emote": "tismicRATKING",
+     "shares": 30,
+     "price": 30.32,
+     "fee": 9.1
+    },
+    {
      "at": "2026-12-17T14:01:39-06:00",
      "side": "buy",
      "emote": "Cody",
@@ -2050,14 +2067,6 @@
      "shares": 10,
      "price": 46.32,
      "fee": 4.63
-    },
-    {
-     "at": "2026-12-16T11:06:17-06:00",
-     "side": "buy",
-     "emote": "Cody",
-     "shares": 28,
-     "price": 41.53,
-     "fee": 11.63
     }
    ]
   },
@@ -2333,7 +2342,7 @@
   },
   "georgiawithak": {
    "cash": 185.43,
-   "worth": 1262.61,
+   "worth": 1290.93,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -2345,7 +2354,7 @@
     {
      "emote": "tismicRATKING",
      "shares": 16,
-     "price": 29.44
+     "price": 31.21
     },
     {
      "emote": "tismicPLEASE",
