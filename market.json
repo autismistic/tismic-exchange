@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17T17:42:08-06:00",
- "open": false,
+ "updated_at": "2026-12-17T18:54:39-06:00",
+ "open": true,
  "last_tick": "2026-12-17T17:42:08-06:00",
  "index": 861.8,
- "stream_open_index": 918.3,
+ "stream_open_index": 861.8,
  "ticks": 94,
  "settings": {
   "start_price": 50,
@@ -444,7 +444,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicHOLY10K",
@@ -724,7 +724,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicRAGE",
@@ -1087,7 +1087,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicW",
@@ -1173,7 +1173,7 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   }
  ],
  "last_boost": {
