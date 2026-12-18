@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T16:14:19-06:00",
+ "updated_at": "2026-12-18T16:17:51-06:00",
  "open": true,
  "last_tick": "2026-12-18T16:00:01-06:00",
- "index": 1014.4,
+ "index": 1018.6,
  "stream_open_index": 861.8,
  "ticks": 101,
  "settings": {
@@ -176,7 +176,7 @@
    "name": "tismicBLOW",
    "tier": 1,
    "img": "emotes/tismicBLOW.gif",
-   "price": 35.91,
+   "price": 37.71,
    "prev": 33.25,
    "history": [
     50,
@@ -212,12 +212,17 @@
     33.25,
     35.91
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 25,
+   "holders": 1,
    "avg_users": 0.8,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 25
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -444,7 +449,7 @@
    "name": "tismicHANGINTHERE",
    "tier": 1,
    "img": "emotes/tismicHANGINTHERE.png",
-   "price": 50.39,
+   "price": 52.91,
    "prev": 46.34,
    "history": [
     50,
@@ -480,12 +485,16 @@
     46.34,
     50.39
    ],
-   "shares_held": 4,
-   "holders": 1,
+   "shares_held": 29,
+   "holders": 2,
    "avg_users": 0.7,
    "needs": 1,
    "hot": false,
    "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 25
+    },
     {
      "login": "georgiawithak",
      "shares": 4
@@ -1253,7 +1262,7 @@
    "name": "tismicW",
    "tier": 1,
    "img": "emotes/tismicW.png",
-   "price": 45.02,
+   "price": 45.47,
    "prev": 46.41,
    "history": [
     50,
@@ -1289,12 +1298,17 @@
     46.41,
     45.02
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 5,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 5
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -1367,7 +1381,7 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 18221.9
+   "worth": 18252.63
   },
   {
    "login": "jimmorrison_",
@@ -1379,7 +1393,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 1614.0
+   "worth": 1624.08
   }
  ],
  "traders": {
@@ -1920,8 +1934,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 2489.15,
-   "worth": 18221.9,
+   "cash": 27.03,
+   "worth": 18252.63,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -1956,6 +1970,11 @@
      "price": 75.82
     },
     {
+     "emote": "tismicHANGINTHERE",
+     "shares": 25,
+     "price": 52.91
+    },
+    {
      "emote": "tismicLION",
      "shares": 21,
      "price": 62.84
@@ -1969,6 +1988,16 @@
      "emote": "tismicRATKING",
      "shares": 30,
      "price": 38.89
+    },
+    {
+     "emote": "tismicBLOW",
+     "shares": 25,
+     "price": 37.71
+    },
+    {
+     "emote": "tismicW",
+     "shares": 5,
+     "price": 45.47
     }
    ],
    "history": [
@@ -2099,6 +2128,30 @@
    ],
    "trades": [
     {
+     "at": "2026-12-18T16:17:51-06:00",
+     "side": "buy",
+     "emote": "tismicW",
+     "shares": 5,
+     "price": 45.25,
+     "fee": 2.26
+    },
+    {
+     "at": "2026-12-18T16:17:36-06:00",
+     "side": "buy",
+     "emote": "tismicBLOW",
+     "shares": 25,
+     "price": 36.81,
+     "fee": 9.2
+    },
+    {
+     "at": "2026-12-18T16:16:50-06:00",
+     "side": "buy",
+     "emote": "tismicHANGINTHERE",
+     "shares": 25,
+     "price": 51.65,
+     "fee": 12.91
+    },
+    {
      "at": "2026-12-18T16:14:19-06:00",
      "side": "sell",
      "emote": "tismicGRIDDLE",
@@ -2193,30 +2246,6 @@
      "shares": 50,
      "price": 47.9,
      "fee": 23.95
-    },
-    {
-     "at": "2026-12-16T13:05:38-06:00",
-     "side": "buy",
-     "emote": "tismicDUCTED",
-     "shares": 50,
-     "price": 49.63,
-     "fee": 24.82
-    },
-    {
-     "at": "2026-12-16T13:05:23-06:00",
-     "side": "buy",
-     "emote": "tismicSTONKS",
-     "shares": 30,
-     "price": 45.11,
-     "fee": 13.53
-    },
-    {
-     "at": "2026-12-16T13:05:06-06:00",
-     "side": "buy",
-     "emote": "tismicSTONKS",
-     "shares": 20,
-     "price": 42.96,
-     "fee": 8.59
     }
    ]
   },
@@ -2508,7 +2537,7 @@
   },
   "georgiawithak": {
    "cash": 185.43,
-   "worth": 1614.0,
+   "worth": 1624.08,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -2535,7 +2564,7 @@
     {
      "emote": "tismicHANGINTHERE",
      "shares": 4,
-     "price": 50.39
+     "price": 52.91
     }
    ],
    "history": [
