@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T12:00:01-06:00",
+ "updated_at": "2026-12-18T12:15:45-06:00",
  "open": true,
  "last_tick": "2026-12-18T12:00:01-06:00",
- "index": 860.1,
+ "index": 860.2,
  "stream_open_index": 861.8,
  "ticks": 97,
  "settings": {
@@ -1206,7 +1206,7 @@
    "name": "tismicYOULOSE",
    "tier": 1,
    "img": "emotes/tismicYOULOSE.png",
-   "price": 24.07,
+   "price": 24.12,
    "prev": 24.81,
    "history": [
     50,
@@ -1238,12 +1238,17 @@
     24.81,
     24.07
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 1,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "jimmorrison_",
+     "shares": 1
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": true
@@ -1265,7 +1270,7 @@
   },
   {
    "login": "jimmorrison_",
-   "worth": 4318.83
+   "worth": 4318.62
   },
   {
    "login": "lordtismic",
@@ -2057,8 +2062,8 @@
    ]
   },
   "jimmorrison_": {
-   "cash": 27.48,
-   "worth": 4318.83,
+   "cash": 3.15,
+   "worth": 4318.62,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -2086,6 +2091,11 @@
      "emote": "tismicPARTY",
      "shares": 3,
      "price": 101.41
+    },
+    {
+     "emote": "tismicYOULOSE",
+     "shares": 1,
+     "price": 24.12
     }
    ],
    "history": [
@@ -2200,6 +2210,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-18T12:15:45-06:00",
+     "side": "buy",
+     "emote": "tismicYOULOSE",
+     "shares": 1,
+     "price": 24.09,
+     "fee": 0.24
+    },
+    {
      "at": "2026-12-18T11:02:35-06:00",
      "side": "buy",
      "emote": "tismicPARTY",
@@ -2310,14 +2328,6 @@
      "shares": 197,
      "price": 43.79,
      "fee": 86.27
-    },
-    {
-     "at": "2026-12-11T12:20:33-06:00",
-     "side": "buy",
-     "emote": "tismicDRAGON",
-     "shares": 186,
-     "price": 75.56,
-     "fee": 140.54
     }
    ]
   },
