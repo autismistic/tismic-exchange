@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T10:12:12-06:00",
- "open": false,
+ "updated_at": "2026-12-18T10:57:06-06:00",
+ "open": true,
  "last_tick": "2026-12-17T18:54:48-06:00",
  "index": 861.8,
  "stream_open_index": 861.8,
@@ -345,7 +345,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicGRIDDLE",
@@ -451,7 +451,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicHOLY10K",
