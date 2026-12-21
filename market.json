@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-21T11:00:01-06:00",
+ "updated_at": "2026-12-21T11:59:44-06:00",
  "open": true,
  "last_tick": "2026-12-21T11:00:01-06:00",
- "index": 1067.4,
+ "index": 1068.1,
  "stream_open_index": 1075.6,
  "ticks": 105,
  "settings": {
@@ -1347,7 +1347,7 @@
    "name": "tismicW",
    "tier": 1,
    "img": "emotes/tismicW.png",
-   "price": 50.08,
+   "price": 50.88,
    "prev": 51.63,
    "history": [
     50,
@@ -1387,7 +1387,7 @@
     51.63,
     50.08
    ],
-   "shares_held": 5,
+   "shares_held": 13,
    "holders": 1,
    "avg_users": 0.6,
    "needs": 1,
@@ -1395,7 +1395,7 @@
    "top_holders": [
     {
      "login": "crazybacon621",
-     "shares": 5
+     "shares": 13
     }
    ],
    "squeeze": false,
@@ -1474,11 +1474,11 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 18693.79
+   "worth": 18796.95
   },
   {
    "login": "jimmorrison_",
-   "worth": 5552.8
+   "worth": 5602.8
   },
   {
    "login": "lordtismic",
@@ -1486,7 +1486,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 1649.76
+   "worth": 1749.76
   }
  ],
  "traders": {
@@ -2064,8 +2064,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 337.45,
-   "worth": 18693.79,
+   "cash": 29.57,
+   "worth": 18796.95,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2126,8 +2126,8 @@
     },
     {
      "emote": "tismicW",
-     "shares": 5,
-     "price": 50.08
+     "shares": 13,
+     "price": 50.88
     }
    ],
    "history": [
@@ -2274,6 +2274,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-21T11:59:44-06:00",
+     "side": "buy",
+     "emote": "tismicW",
+     "shares": 8,
+     "price": 50.48,
+     "fee": 4.04
+    },
+    {
      "at": "2026-12-18T16:17:51-06:00",
      "side": "buy",
      "emote": "tismicW",
@@ -2384,20 +2392,12 @@
      "shares": 33,
      "price": 50.47,
      "fee": 16.66
-    },
-    {
-     "at": "2026-12-16T13:06:09-06:00",
-     "side": "buy",
-     "emote": "tismicPARTY",
-     "shares": 50,
-     "price": 47.9,
-     "fee": 23.95
     }
    ]
   },
   "jimmorrison_": {
-   "cash": 1.15,
-   "worth": 5552.8,
+   "cash": 51.15,
+   "worth": 5602.8,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -2693,8 +2693,8 @@
    ]
   },
   "georgiawithak": {
-   "cash": 185.43,
-   "worth": 1649.76,
+   "cash": 285.43,
+   "worth": 1749.76,
    "record": {
     "points": 1,
     "firsts": 0,
