@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T11:02:55-06:00",
+ "updated_at": "2026-12-22T11:16:15-06:00",
  "open": true,
  "last_tick": "2026-12-22T11:00:01-06:00",
- "index": 1077.0,
+ "index": 1076.8,
  "stream_open_index": 1106.5,
  "ticks": 113,
  "settings": {
@@ -1593,7 +1593,7 @@
    "name": "tismicYOULOSE",
    "tier": 1,
    "img": "emotes/tismicYOULOSE.png",
-   "price": 135.78,
+   "price": 135.51,
    "prev": 141.33,
    "history": [
     50,
@@ -1641,8 +1641,8 @@
     141.33,
     135.78
    ],
-   "shares_held": 719,
-   "holders": 3,
+   "shares_held": 718,
+   "holders": 2,
    "avg_users": 1.3,
    "needs": 2,
    "hot": false,
@@ -1654,10 +1654,6 @@
     {
      "login": "crazybacon621",
      "shares": 35
-    },
-    {
-     "login": "jimmorrison_",
-     "shares": 1
     }
    ],
    "squeeze": false,
@@ -1673,19 +1669,19 @@
  "leaderboard": [
   {
    "login": "topmarine59",
-   "worth": 93166.63
+   "worth": 92982.22
   },
   {
    "login": "crazybacon621",
-   "worth": 22248.19
+   "worth": 22338.74
   },
   {
    "login": "jimmorrison_",
-   "worth": 5139.85
+   "worth": 5188.35
   },
   {
    "login": "georgiawithak",
-   "worth": 1764.75
+   "worth": 1864.75
   },
   {
    "login": "lordtismic",
@@ -1699,7 +1695,7 @@
  "traders": {
   "topmarine59": {
    "cash": 1.05,
-   "worth": 93166.63,
+   "worth": 92982.22,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -1711,7 +1707,7 @@
     {
      "emote": "tismicYOULOSE",
      "shares": 683,
-     "price": 135.78
+     "price": 135.51
     },
     {
      "emote": "tismicRAGE",
@@ -2346,8 +2342,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 4.94,
-   "worth": 22248.19,
+   "cash": 104.94,
+   "worth": 22338.74,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2359,7 +2355,7 @@
     {
      "emote": "tismicYOULOSE",
      "shares": 35,
-     "price": 135.78
+     "price": 135.51
     },
     {
      "emote": "tismicPLEASE",
@@ -2715,8 +2711,8 @@
    ]
   },
   "jimmorrison_": {
-   "cash": 148.25,
-   "worth": 5139.85,
+   "cash": 332.53,
+   "worth": 5188.35,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -2744,11 +2740,6 @@
      "emote": "tismicPARTY",
      "shares": 11,
      "price": 68.46
-    },
-    {
-     "emote": "tismicYOULOSE",
-     "shares": 1,
-     "price": 135.78
     }
    ],
    "history": [
@@ -2927,6 +2918,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-22T11:16:15-06:00",
+     "side": "sell",
+     "emote": "tismicYOULOSE",
+     "shares": 1,
+     "price": 135.64,
+     "fee": 1.36
+    },
+    {
      "at": "2026-12-21T14:13:11-06:00",
      "side": "buy",
      "emote": "tismicCLEANUP",
@@ -3037,20 +3036,12 @@
      "shares": 10,
      "price": 54.46,
      "fee": 5.45
-    },
-    {
-     "at": "2026-12-16T13:13:32-06:00",
-     "side": "buy",
-     "emote": "tismicW",
-     "shares": 8,
-     "price": 39.5,
-     "fee": 3.16
     }
    ]
   },
   "georgiawithak": {
-   "cash": 285.43,
-   "worth": 1764.75,
+   "cash": 385.43,
+   "worth": 1864.75,
    "record": {
     "points": 1,
     "firsts": 0,
