@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T17:27:31-06:00",
+ "updated_at": "2026-12-22T17:35:30-06:00",
  "open": true,
  "last_tick": "2026-12-22T17:00:01-06:00",
- "index": 1958.3,
+ "index": 1960.8,
  "stream_open_index": 1106.5,
  "ticks": 119,
  "settings": {
@@ -188,7 +188,7 @@
    "name": "tismicBLOW",
    "tier": 1,
    "img": "emotes/tismicBLOW.gif",
-   "price": 38.21,
+   "price": 41.04,
    "prev": 37.17,
    "history": [
     48.42,
@@ -240,12 +240,16 @@
     37.17,
     36.05
    ],
-   "shares_held": 30,
-   "holders": 1,
+   "shares_held": 67,
+   "holders": 2,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
    "top_holders": [
+    {
+     "login": "remmonn",
+     "shares": 37
+    },
     {
      "login": "crazybacon621",
      "shares": 30
@@ -1791,7 +1795,7 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 43127.4
+   "worth": 43212.3
   },
   {
    "login": "jimmorrison_",
@@ -1808,6 +1812,10 @@
   {
    "login": "lordtismic",
    "worth": 1667.2
+  },
+  {
+   "login": "remmonn",
+   "worth": 1537.88
   }
  ],
  "traders": {
@@ -2514,7 +2522,7 @@
   },
   "crazybacon621": {
    "cash": 31.43,
-   "worth": 43127.4,
+   "worth": 43212.3,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2596,7 +2604,7 @@
     {
      "emote": "tismicBLOW",
      "shares": 30,
-     "price": 38.21
+     "price": 41.04
     },
     {
      "emote": "tismicRATKING",
@@ -4064,8 +4072,8 @@
    "trades": []
   },
   "remmonn": {
-   "cash": 1500.0,
-   "worth": 1500.0,
+   "cash": 19.4,
+   "worth": 1537.88,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -4073,7 +4081,13 @@
     "thirds": 0,
     "seasons": 0
    },
-   "holdings": [],
+   "holdings": [
+    {
+     "emote": "tismicBLOW",
+     "shares": 37,
+     "price": 41.04
+    }
+   ],
    "history": [
     [
      "2026-12-15T11:00:01-06:00",
@@ -4272,7 +4286,16 @@
      1500.0
     ]
    ],
-   "trades": []
+   "trades": [
+    {
+     "at": "2026-12-22T17:35:30-06:00",
+     "side": "buy",
+     "emote": "tismicBLOW",
+     "shares": 37,
+     "price": 39.62,
+     "fee": 14.66
+    }
+   ]
   },
   "wadegretzky": {
    "cash": 1300.0,
