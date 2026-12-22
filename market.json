@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T16:00:01-06:00",
+ "updated_at": "2026-12-22T16:25:47-06:00",
  "open": true,
  "last_tick": "2026-12-22T16:00:01-06:00",
- "index": 1774.9,
+ "index": 1775.1,
  "stream_open_index": 1106.5,
  "ticks": 118,
  "settings": {
@@ -691,7 +691,7 @@
    "name": "tismicKRYABOUTIT",
    "tier": 3,
    "img": "emotes/tismicKRYABOUTIT.png",
-   "price": 12.7,
+   "price": 12.93,
    "prev": 13.09,
    "history": [
     50.0,
@@ -743,12 +743,17 @@
     13.09,
     12.7
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 9,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "somerasta",
+     "shares": 9
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -1777,7 +1782,7 @@
   },
   {
    "login": "somerasta",
-   "worth": 2285.17
+   "worth": 2285.1
   },
   {
    "login": "georgiawithak",
@@ -2134,8 +2139,8 @@
    ]
   },
   "somerasta": {
-   "cash": 118.25,
-   "worth": 2285.17,
+   "cash": 1.81,
+   "worth": 2285.1,
    "record": {
     "points": 10,
     "firsts": 1,
@@ -2148,6 +2153,11 @@
      "emote": "tismicDRAGON",
      "shares": 24,
      "price": 82.78
+    },
+    {
+     "emote": "tismicKRYABOUTIT",
+     "shares": 9,
+     "price": 12.93
     },
     {
      "emote": "tismicRAGE",
@@ -2356,6 +2366,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-22T16:25:47-06:00",
+     "side": "buy",
+     "emote": "tismicKRYABOUTIT",
+     "shares": 9,
+     "price": 12.81,
+     "fee": 1.15
+    },
+    {
      "at": "2026-12-22T15:08:17-06:00",
      "side": "buy",
      "emote": "tismicRAGE",
@@ -2466,14 +2484,6 @@
      "shares": 226,
      "price": 55.95,
      "fee": 126.45
-    },
-    {
-     "at": "2026-12-11T15:02:25-06:00",
-     "side": "sell",
-     "emote": "tismicW",
-     "shares": 173,
-     "price": 66.84,
-     "fee": 115.63
     }
    ]
   },
