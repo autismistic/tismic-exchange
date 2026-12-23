@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-23T15:02:17-06:00",
+ "updated_at": "2026-12-23T15:36:58-06:00",
  "open": true,
  "last_tick": "2026-12-23T15:00:01-06:00",
- "index": 1810.9,
+ "index": 1812.6,
  "stream_open_index": 1340.7,
  "ticks": 126,
  "settings": {
@@ -712,7 +712,7 @@
    "name": "tismicKRYABOUTIT",
    "tier": 3,
    "img": "emotes/tismicKRYABOUTIT.png",
-   "price": 9.93,
+   "price": 11.88,
    "prev": 10.24,
    "history": [
     40.4,
@@ -764,12 +764,17 @@
     10.24,
     9.93
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 98,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 98
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -1815,7 +1820,7 @@
  "leaderboard": [
   {
    "login": "crazybacon621",
-   "worth": 168424.33
+   "worth": 168509.69
   },
   {
    "login": "topmarine59",
@@ -2591,8 +2596,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 1081.49,
-   "worth": 168424.33,
+   "cash": 2.61,
+   "worth": 168509.69,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2690,6 +2695,11 @@
      "emote": "tismicSPICY5K",
      "shares": 88,
      "price": 13.76
+    },
+    {
+     "emote": "tismicKRYABOUTIT",
+     "shares": 98,
+     "price": 11.88
     }
    ],
    "history": [
@@ -2920,6 +2930,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-23T15:36:58-06:00",
+     "side": "buy",
+     "emote": "tismicKRYABOUTIT",
+     "shares": 98,
+     "price": 10.9,
+     "fee": 10.68
+    },
+    {
      "at": "2026-12-23T14:03:08-06:00",
      "side": "buy",
      "emote": "tismicSPICY5K",
@@ -3030,14 +3048,6 @@
      "shares": 50,
      "price": 79.15,
      "fee": 39.58
-    },
-    {
-     "at": "2026-12-23T12:02:10-06:00",
-     "side": "buy",
-     "emote": "tismicCLEANUP",
-     "shares": 50,
-     "price": 85.47,
-     "fee": 42.73
     }
    ]
   },
