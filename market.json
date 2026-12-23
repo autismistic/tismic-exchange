@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-23T11:30:48-06:00",
+ "updated_at": "2026-12-23T11:44:15-06:00",
  "open": true,
  "last_tick": "2026-12-23T11:00:01-06:00",
- "index": 1828.4,
+ "index": 1829.7,
  "stream_open_index": 1340.7,
  "ticks": 122,
  "settings": {
@@ -991,7 +991,7 @@
    "name": "tismicPLEASE",
    "tier": 1,
    "img": "emotes/tismicPLEASE.gif",
-   "price": 575.88,
+   "price": 571.27,
    "prev": 58.17,
    "history": [
     44.27,
@@ -1043,17 +1043,12 @@
     58.17,
     639.87
    ],
-   "shares_held": 4,
-   "holders": 1,
+   "shares_held": 0,
+   "holders": 0,
    "avg_users": 0.7,
    "needs": 1,
    "hot": false,
-   "top_holders": [
-    {
-     "login": "georgiawithak",
-     "shares": 4
-    }
-   ],
+   "top_holders": [],
    "squeeze": true,
    "squeeze_from": 58.17,
    "interest": false
@@ -1573,7 +1568,7 @@
    "name": "tismicTOM",
    "tier": 1,
    "img": "emotes/tismicTOM.png",
-   "price": 76.8,
+   "price": 82.94,
    "prev": 79.18,
    "history": [
     44.27,
@@ -1625,12 +1620,17 @@
     79.18,
     76.8
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 40,
+   "holders": 1,
    "avg_users": 0.6,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "crazybacon621",
+     "shares": 40
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": false
@@ -1794,7 +1794,7 @@
   },
   {
    "login": "crazybacon621",
-   "worth": 75704.1
+   "worth": 75794.95
   },
   {
    "login": "jimmorrison_",
@@ -1802,7 +1802,7 @@
   },
   {
    "login": "georgiawithak",
-   "worth": 4277.73
+   "worth": 4245.59
   },
   {
    "login": "somerasta",
@@ -2539,8 +2539,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 3237.5,
-   "worth": 75704.1,
+   "cash": 10.75,
+   "worth": 75794.95,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2603,6 +2603,11 @@
      "emote": "tismicSAVEME",
      "shares": 70,
      "price": 52.87
+    },
+    {
+     "emote": "tismicTOM",
+     "shares": 40,
+     "price": 82.94
     },
     {
      "emote": "tismicBLOW",
@@ -2842,6 +2847,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-23T11:39:42-06:00",
+     "side": "buy",
+     "emote": "tismicTOM",
+     "shares": 40,
+     "price": 79.87,
+     "fee": 31.95
+    },
+    {
      "at": "2026-12-23T11:30:48-06:00",
      "side": "buy",
      "emote": "Cody",
@@ -2952,14 +2965,6 @@
      "shares": 20,
      "price": 63.25,
      "fee": 12.65
-    },
-    {
-     "at": "2026-12-22T17:26:58-06:00",
-     "side": "buy",
-     "emote": "tismicPARTY",
-     "shares": 40,
-     "price": 76.91,
-     "fee": 30.76
     }
    ]
   },
@@ -3344,8 +3349,8 @@
    ]
   },
   "georgiawithak": {
-   "cash": 525.5,
-   "worth": 4277.73,
+   "cash": 2796.88,
+   "worth": 4245.59,
    "record": {
     "points": 1,
     "firsts": 0,
@@ -3354,11 +3359,6 @@
     "seasons": 1
    },
    "holdings": [
-    {
-     "emote": "tismicPLEASE",
-     "shares": 4,
-     "price": 575.88
-    },
     {
      "emote": "tismicRATKING",
      "shares": 16,
@@ -3587,6 +3587,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-23T11:44:15-06:00",
+     "side": "sell",
+     "emote": "tismicPLEASE",
+     "shares": 4,
+     "price": 573.58,
+     "fee": 22.94
+    },
+    {
      "at": "2026-12-17T11:00:44-06:00",
      "side": "buy",
      "emote": "tismicPLEASE",
@@ -3697,20 +3705,12 @@
      "shares": 1,
      "price": 48.3,
      "fee": 0.48
-    },
-    {
-     "at": "2026-12-14T13:44:59-06:00",
-     "side": "buy",
-     "emote": "tismicRATKING",
-     "shares": 11,
-     "price": 25.59,
-     "fee": 2.81
     }
    ]
   },
   "dirtydieself250": {
-   "cash": 1100.0,
-   "worth": 1100.0,
+   "cash": 1200.0,
+   "worth": 1200.0,
    "record": {
     "points": 0,
     "firsts": 0,
