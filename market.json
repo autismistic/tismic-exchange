@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28T12:00:01-06:00",
+ "updated_at": "2026-12-28T12:36:28-06:00",
  "open": true,
  "last_tick": "2026-12-28T12:00:01-06:00",
- "index": 1706.0,
+ "index": 1529.1,
  "stream_open_index": 1744.4,
  "ticks": 132,
  "settings": {
@@ -1740,7 +1740,7 @@
    "name": "tismicYOULOSE",
    "tier": 1,
    "img": "emotes/tismicYOULOSE.png",
-   "price": 208.48,
+   "price": 5.0,
    "prev": 215.51,
    "history": [
     33.65,
@@ -1792,16 +1792,12 @@
     215.51,
     208.48
    ],
-   "shares_held": 718,
-   "holders": 2,
+   "shares_held": 35,
+   "holders": 1,
    "avg_users": 2.0,
    "needs": 2,
    "hot": false,
    "top_holders": [
-    {
-     "login": "topmarine59",
-     "shares": 683
-    },
     {
      "login": "crazybacon621",
      "shares": 35
@@ -1820,11 +1816,11 @@
  "leaderboard": [
   {
    "login": "crazybacon621",
-   "worth": 160761.66
+   "worth": 153639.86
   },
   {
    "login": "topmarine59",
-   "worth": 156912.19
+   "worth": 86694.74
   },
   {
    "login": "jimmorrison_",
@@ -1849,8 +1845,8 @@
  ],
  "traders": {
   "topmarine59": {
-   "cash": 82.66,
-   "worth": 156912.19,
+   "cash": 72257.05,
+   "worth": 86694.74,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -1859,11 +1855,6 @@
     "seasons": 1
    },
    "holdings": [
-    {
-     "emote": "tismicYOULOSE",
-     "shares": 683,
-     "price": 208.48
-    },
     {
      "emote": "tismicBLOW",
      "shares": 131,
@@ -2127,6 +2118,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-28T12:36:28-06:00",
+     "side": "sell",
+     "emote": "tismicYOULOSE",
+     "shares": 683,
+     "price": 106.74,
+     "fee": 729.03
+    },
+    {
      "at": "2026-12-23T12:00:38-06:00",
      "side": "buy",
      "emote": "tismicBLOW",
@@ -2237,14 +2236,6 @@
      "shares": 1,
      "price": 44.58,
      "fee": 0.45
-    },
-    {
-     "at": "2026-12-16T12:43:17-06:00",
-     "side": "buy",
-     "emote": "tismicTHANKYOU",
-     "shares": 247,
-     "price": 57.54,
-     "fee": 142.12
     }
    ]
   },
@@ -2640,7 +2631,7 @@
   },
   "crazybacon621": {
    "cash": 3460.52,
-   "worth": 160761.66,
+   "worth": 153639.86,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2705,11 +2696,6 @@
      "price": 71.79
     },
     {
-     "emote": "tismicYOULOSE",
-     "shares": 35,
-     "price": 208.48
-    },
-    {
      "emote": "Cody",
      "shares": 58,
      "price": 110.95
@@ -2743,6 +2729,11 @@
      "emote": "tismicKRYABOUTIT",
      "shares": 98,
      "price": 10.51
+    },
+    {
+     "emote": "tismicYOULOSE",
+     "shares": 35,
+     "price": 5.0
     }
    ],
    "history": [
