@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28T12:36:28-06:00",
+ "updated_at": "2026-12-28T12:36:42-06:00",
  "open": true,
  "last_tick": "2026-12-28T12:00:01-06:00",
- "index": 1529.1,
+ "index": 1569.8,
  "stream_open_index": 1744.4,
  "ticks": 132,
  "settings": {
@@ -1449,7 +1449,7 @@
    "name": "tismicSUS1K",
    "tier": 1,
    "img": "emotes/tismicSUS1K.png",
-   "price": 11.41,
+   "price": 58.26,
    "prev": 11.76,
    "history": [
     36.31,
@@ -1501,12 +1501,17 @@
     11.76,
     11.41
    ],
-   "shares_held": 0,
-   "holders": 0,
+   "shares_held": 2053,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
-   "top_holders": [],
+   "top_holders": [
+    {
+     "login": "topmarine59",
+     "shares": 2053
+    }
+   ],
    "squeeze": false,
    "squeeze_from": null,
    "interest": true
@@ -1820,7 +1825,7 @@
   },
   {
    "login": "topmarine59",
-   "worth": 86694.74
+   "worth": 134081.47
   },
   {
    "login": "jimmorrison_",
@@ -1845,8 +1850,8 @@
  ],
  "traders": {
   "topmarine59": {
-   "cash": 72257.05,
-   "worth": 86694.74,
+   "cash": 36.0,
+   "worth": 134081.47,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -1855,6 +1860,11 @@
     "seasons": 1
    },
    "holdings": [
+    {
+     "emote": "tismicSUS1K",
+     "shares": 2053,
+     "price": 58.26
+    },
     {
      "emote": "tismicBLOW",
      "shares": 131,
@@ -2118,6 +2128,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-28T12:36:42-06:00",
+     "side": "buy",
+     "emote": "tismicSUS1K",
+     "shares": 2053,
+     "price": 34.83,
+     "fee": 715.06
+    },
+    {
      "at": "2026-12-28T12:36:28-06:00",
      "side": "sell",
      "emote": "tismicYOULOSE",
@@ -2228,14 +2246,6 @@
      "shares": 247,
      "price": 80.62,
      "fee": 199.13
-    },
-    {
-     "at": "2026-12-16T12:43:42-06:00",
-     "side": "buy",
-     "emote": "tismicGRIDDLE",
-     "shares": 1,
-     "price": 44.58,
-     "fee": 0.45
     }
    ]
   },
