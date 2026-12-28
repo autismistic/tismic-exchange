@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28T15:00:01-06:00",
+ "updated_at": "2026-12-28T15:53:20-06:00",
  "open": true,
  "last_tick": "2026-12-28T15:00:01-06:00",
- "index": 1530.8,
+ "index": 1532.5,
  "stream_open_index": 1744.4,
  "ticks": 135,
  "settings": {
@@ -1453,7 +1453,7 @@
    "name": "tismicSUS1K",
    "tier": 1,
    "img": "emotes/tismicSUS1K.png",
-   "price": 70.87,
+   "price": 72.85,
    "prev": 66.54,
    "history": [
     33.14,
@@ -1505,7 +1505,7 @@
     66.54,
     70.87
    ],
-   "shares_held": 2055,
+   "shares_held": 2069,
    "holders": 2,
    "avg_users": 0.7,
    "needs": 1,
@@ -1517,7 +1517,7 @@
     },
     {
      "login": "somerasta",
-     "shares": 2
+     "shares": 16
     }
    ],
    "squeeze": false,
@@ -1825,7 +1825,7 @@
  "leaderboard": [
   {
    "login": "topmarine59",
-   "worth": 183949.95
+   "worth": 188014.89
   },
   {
    "login": "crazybacon621",
@@ -1837,7 +1837,7 @@
   },
   {
    "login": "somerasta",
-   "worth": 11720.45
+   "worth": 11728.21
   },
   {
    "login": "georgiawithak",
@@ -1855,7 +1855,7 @@
  "traders": {
   "topmarine59": {
    "cash": 14175.16,
-   "worth": 183949.95,
+   "worth": 188014.89,
    "record": {
     "points": 7,
     "firsts": 0,
@@ -1867,7 +1867,7 @@
     {
      "emote": "tismicSUS1K",
      "shares": 2053,
-     "price": 70.87
+     "price": 72.85
     },
     {
      "emote": "tismicBLOW",
@@ -2266,8 +2266,8 @@
    ]
   },
   "somerasta": {
-   "cash": 1041.03,
-   "worth": 11720.45,
+   "cash": 24.93,
+   "worth": 11728.21,
    "record": {
     "points": 10,
     "firsts": 1,
@@ -2283,8 +2283,8 @@
     },
     {
      "emote": "tismicSUS1K",
-     "shares": 2,
-     "price": 70.87
+     "shares": 16,
+     "price": 72.85
     }
    ],
    "history": [
@@ -2551,6 +2551,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-28T15:53:20-06:00",
+     "side": "buy",
+     "emote": "tismicSUS1K",
+     "shares": 14,
+     "price": 71.86,
+     "fee": 10.06
+    },
+    {
      "at": "2026-12-28T13:05:05-06:00",
      "side": "buy",
      "emote": "tismicSUS1K",
@@ -2661,14 +2669,6 @@
      "shares": 53,
      "price": 50.91,
      "fee": 26.98
-    },
-    {
-     "at": "2026-12-23T10:59:17-06:00",
-     "side": "sell",
-     "emote": "tismicDRAGON",
-     "shares": 25,
-     "price": 109.28,
-     "fee": 27.32
     }
    ]
   },
