@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T14:27:08-06:00",
+ "updated_at": "2026-12-29T14:58:25-06:00",
  "open": true,
  "last_tick": "2026-12-29T14:00:01-06:00",
- "index": 3225.7,
+ "index": 3224.3,
  "stream_open_index": 1678.2,
  "ticks": 142,
  "settings": {
@@ -796,7 +796,7 @@
    "name": "tismicLION",
    "tier": 1,
    "img": "emotes/tismicLION.png",
-   "price": 810.17,
+   "price": 808.55,
    "prev": 96.91,
    "history": [
     58.67,
@@ -848,7 +848,7 @@
     96.91,
     1066.01
    ],
-   "shares_held": 20,
+   "shares_held": 19,
    "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
@@ -856,7 +856,7 @@
    "top_holders": [
     {
      "login": "jimmorrison_",
-     "shares": 20
+     "shares": 19
     }
    ],
    "squeeze": true,
@@ -1847,7 +1847,7 @@
   },
   {
    "login": "jimmorrison_",
-   "worth": 58351.53
+   "worth": 58361.85
   },
   {
    "login": "somerasta",
@@ -3278,8 +3278,8 @@
    ]
   },
   "jimmorrison_": {
-   "cash": 1323.24,
-   "worth": 58351.53,
+   "cash": 2174.51,
+   "worth": 58361.85,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -3295,8 +3295,8 @@
     },
     {
      "emote": "tismicLION",
-     "shares": 20,
-     "price": 810.17
+     "shares": 19,
+     "price": 808.55
     },
     {
      "emote": "tismicDRAGON",
@@ -3651,6 +3651,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-29T14:58:25-06:00",
+     "side": "sell",
+     "emote": "tismicLION",
+     "shares": 1,
+     "price": 809.36,
+     "fee": 8.09
+    },
+    {
      "at": "2026-12-23T14:04:15-06:00",
      "side": "buy",
      "emote": "tismicSPICY5K",
@@ -3761,14 +3769,6 @@
      "shares": 58,
      "price": 34.01,
      "fee": 19.73
-    },
-    {
-     "at": "2026-12-22T12:00:42-06:00",
-     "side": "sell",
-     "emote": "tismicPLEASE",
-     "shares": 30,
-     "price": 66.87,
-     "fee": 20.06
     }
    ]
   },
@@ -9582,6 +9582,20 @@
      1100.0
     ]
    ],
+   "trades": []
+  },
+  "remy_lexington": {
+   "cash": 1100.0,
+   "worth": 1100.0,
+   "record": {
+    "points": 0,
+    "firsts": 0,
+    "seconds": 0,
+    "thirds": 0,
+    "seasons": 0
+   },
+   "holdings": [],
+   "history": [],
    "trades": []
   }
  }
