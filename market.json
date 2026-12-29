@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T14:00:01-06:00",
+ "updated_at": "2026-12-29T14:13:16-06:00",
  "open": true,
  "last_tick": "2026-12-29T14:00:01-06:00",
- "index": 3362.0,
+ "index": 3139.5,
  "stream_open_index": 1678.2,
  "ticks": 142,
  "settings": {
@@ -787,7 +787,7 @@
    "name": "tismicLION",
    "tier": 1,
    "img": "emotes/tismicLION.png",
-   "price": 1066.01,
+   "price": 810.17,
    "prev": 96.91,
    "history": [
     58.67,
@@ -839,16 +839,12 @@
     96.91,
     1066.01
    ],
-   "shares_held": 140,
-   "holders": 2,
+   "shares_held": 20,
+   "holders": 1,
    "avg_users": 0.5,
    "needs": 1,
    "hot": false,
    "top_holders": [
-    {
-     "login": "crazybacon621",
-     "shares": 120
-    },
     {
      "login": "jimmorrison_",
      "shares": 20
@@ -1834,7 +1830,7 @@
  "leaderboard": [
   {
    "login": "crazybacon621",
-   "worth": 407892.23
+   "worth": 391416.12
   },
   {
    "login": "topmarine59",
@@ -1842,7 +1838,7 @@
   },
   {
    "login": "jimmorrison_",
-   "worth": 66758.07
+   "worth": 61641.27
   },
   {
    "login": "somerasta",
@@ -2743,8 +2739,8 @@
    ]
   },
   "crazybacon621": {
-   "cash": 2702.71,
-   "worth": 407892.23,
+   "cash": 114147.8,
+   "worth": 391416.12,
    "record": {
     "points": 0,
     "firsts": 0,
@@ -2753,11 +2749,6 @@
     "seasons": 0
    },
    "holdings": [
-    {
-     "emote": "tismicLION",
-     "shares": 120,
-     "price": 1066.01
-    },
     {
      "emote": "tismicSAVEME",
      "shares": 120,
@@ -3146,6 +3137,14 @@
    ],
    "trades": [
     {
+     "at": "2026-12-29T14:13:16-06:00",
+     "side": "sell",
+     "emote": "tismicLION",
+     "shares": 120,
+     "price": 938.09,
+     "fee": 1125.71
+    },
+    {
      "at": "2026-12-29T13:09:56-06:00",
      "side": "buy",
      "emote": "tismicRAGE",
@@ -3256,20 +3255,12 @@
      "shares": 50,
      "price": 61.93,
      "fee": 30.96
-    },
-    {
-     "at": "2026-12-23T12:02:51-06:00",
-     "side": "buy",
-     "emote": "tismicTHANKYOU",
-     "shares": 50,
-     "price": 65.98,
-     "fee": 32.99
     }
    ]
   },
   "jimmorrison_": {
    "cash": 1323.24,
-   "worth": 66758.07,
+   "worth": 61641.27,
    "record": {
     "points": 5,
     "firsts": 0,
@@ -3286,7 +3277,7 @@
     {
      "emote": "tismicLION",
      "shares": 20,
-     "price": 1066.01
+     "price": 810.17
     },
     {
      "emote": "tismicDRAGON",
