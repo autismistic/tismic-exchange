@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-29T10:45:41-06:00",
- "open": false,
+ "updated_at": "2026-12-29T10:59:09-06:00",
+ "open": true,
  "last_tick": "2026-12-28T17:58:22-06:00",
  "index": 1678.2,
- "stream_open_index": 1744.4,
+ "stream_open_index": 1678.2,
  "ticks": 138,
  "settings": {
   "start_price": 50,
@@ -182,7 +182,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicBLOW",
@@ -486,7 +486,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicGRIDDLE",
@@ -565,7 +565,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicHANGINTHERE",
@@ -1447,7 +1447,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": true
   },
   {
    "name": "tismicSUS1K",
@@ -1522,7 +1522,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicTHANKYOU",
@@ -1668,7 +1668,7 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": false
   },
   {
    "name": "tismicW",
