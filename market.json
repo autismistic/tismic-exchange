@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:07:55-06:00",
+ "updated_at": "2026-12-29T20:20:20-06:00",
  "open": false,
  "last_tick": "2026-12-29T18:07:55-06:00",
  "index": 2902.4,
@@ -10,7 +10,13 @@
   "start_cash": 1000,
   "stipend": 100,
   "fee": 0.01,
-  "max_shares": null
+  "max_shares": null,
+  "impact": 0.002,
+  "lasting": 0.25,
+  "floor": 5,
+  "crash_price": 0.01,
+  "crash_max_buy": 500,
+  "crash_cap_until": 1
  },
  "season": {
   "number": 2,
@@ -182,7 +188,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicBLOW",
@@ -261,7 +269,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicCLEANUP",
@@ -336,7 +346,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicDRAGON",
@@ -411,7 +423,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicDUCTED",
@@ -490,7 +504,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": true,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicGRIDDLE",
@@ -565,7 +581,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": true,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicHANGINTHERE",
@@ -644,7 +662,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicHOLY10K",
@@ -715,7 +735,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicKRYABOUTIT",
@@ -786,7 +808,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicLION",
@@ -857,7 +881,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicLIZZZ",
@@ -932,7 +958,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicPARTY",
@@ -1007,7 +1035,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicPLEASE",
@@ -1078,7 +1108,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicRAGE",
@@ -1149,7 +1181,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicRATKING",
@@ -1228,7 +1262,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicSAVEME",
@@ -1294,7 +1330,9 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicSPICY5K",
@@ -1369,7 +1407,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicSTONKS",
@@ -1448,7 +1488,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": true
+   "interest": true,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicSUS1K",
@@ -1523,7 +1565,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicTHANKYOU",
@@ -1589,7 +1633,9 @@
    "top_holders": [],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicTOM",
@@ -1660,7 +1706,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicW",
@@ -1735,7 +1783,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   },
   {
    "name": "tismicYOULOSE",
@@ -1814,7 +1864,9 @@
    ],
    "squeeze": false,
    "squeeze_from": null,
-   "interest": false
+   "interest": false,
+   "crashed": false,
+   "crash_capped": false
   }
  ],
  "last_boost": {
